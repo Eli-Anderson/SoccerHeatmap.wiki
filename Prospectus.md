@@ -1,5 +1,7 @@
 # Prospectus
 
+[Google Doc](https://docs.google.com/document/d/1K3HjBuzee_hpVZWTIgAQncMojEuNA58HDLWKWvzD-tc/edit?usp=sharing)
+
 Title: “Creating and analyzing heat maps for soccer data”
 Team: Christian Gerner, Amir H. Ebrahimzadeh, Cameron Helme, Edward Johnson, Eli Anderson
 
