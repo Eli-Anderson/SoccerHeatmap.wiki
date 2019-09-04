@@ -1,14 +1,20 @@
 # Prospectus
+
 Title: “Creating and analyzing heat maps for soccer data”
 Team: Christian Gerner, Amir H. Ebrahimzadeh, Cameron Helme, Edward Johnson, Eli Anderson
+
 ## Team Description #todo
+
 ### Cameron Helme: 
 Cameron is a Computer Science student at Grand Valley State University who is currently searching for employment in the software engineering field. His strength lies in writing software in languages such as C, Java, and Python. Cameron has some experience with back-end web development using PHP and NoSQL databases, as well as limited experience in front end development using frameworks such as React and VueJS.
 
 ## Anticipation of Growth Areas #todo
+
 ### Cameron Helme: 
 Although I am very interested in machine learning, I have not studied it beyond a theoretical level. I am excited to learn how to implement machine learning algorithms to a specific application. I am also not very experienced in UI design, which seems to be a key aspect of our project. I plan to learn more about each of these things as we move forward with development.
+
 ## Project Description
+
 General Idea
 Due to the fact that nowadays soccer games are electronically recorded and encoded more and more often, this project aims the target of visualizing many important occurring events in a soccer game on a heat map. These events include fouls, shot on goal or corner kicks which build the foundation for more subtle and detailed analysis.
 The encoded data will be pulled from publicly available databases, i. e. on “Kaggle” (e.g. “Football events”, “European soccer database supplementary”). One relational database with cleaned and uploaded data will be made accessible for the usage for this project. Recorded data may include match, teams, type of event, players involved in event, position of event on the field and much more.
@@ -17,7 +23,14 @@ The concrete idea is to generate a plot of all events in a single game (or for a
 Technology-wise there are no specific requirements, the system should be using data from a relational database and database connection, as well as where to find which kind of information in the database, should be configurable.
 
 ## Description of intended features/backlog #todo
+
+App should be able to:
+* Retrieve data from API or database (Kaggle)
+* Sort data by different factors (teams, players, games, etc.)
+* Display this information in a user friendly manner
+
 ## Anticipated Platform / Tooling #todo
+
 ## Ethical considerations
 
 2.02. Not knowingly use software that is obtained or retained either illegally or unethically.
