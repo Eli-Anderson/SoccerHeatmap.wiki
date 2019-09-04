@@ -19,6 +19,10 @@ Christian is  a Computer Science student at the University Of Applied Sciences H
 ### Eli Anderson:
 Eli is a Computer Science student at Grand Valley State University. He has experience in full-stack web development, including working with NodeJS backends, MySQL databases, and React and Bootstrap frontend libraries. He likes working with UI and UX, but also enjoys server programming. Eli is proficient in JavaScript, but also has experience with Java, Python, and C.
 
+
+### Edward Johnson:
+Edward is a Computer Science student at Grand Valley State university. He has experience with Java, Python, C, SQL databases, NoSQL databases, network programming, and using R for statistical analysis. His strength are adaptability to new languages and tools and application of problem solving to meet project goals. 
+
 ## Anticipation of Growth Areas #todo
 
 ### Cameron Helme: 
@@ -32,6 +36,9 @@ I am very interested in machine learning and usable GUIs. As I have little to no
 
 ### Eli Anderson:
 I am most interested in UI/UX design and server or API programming. I have some experience in those fields, but I feel like I can improve my skills. Most of all, however, I want to work on my teamwork abilities, as I have not had much of any experience with group projects. Finally, I want to become more familiar with workflow tools like ZenHub, which will help me keep track of progress. I am excited to create a real, purposeful, and usable app!
+
+### Edward Johnson:
+I am interested in how our program will be able to pull and use information from the keggle database depending on what we need, as though I have worked with SQL databases in the past, I have not developed any programs that could interact and pull information from a database on command. GUIs are not my strongest suit, but I am interested in how our program will be able to display this data in an easily digestible way and provide a user-friendly interface to allow the user to customize what information they want to see. Finally, if we decide to make our program a web-based one, I have little experience in web development but it is a skill I am interested in acquiring.  
 
 ## Project Description
 
