@@ -1,12 +1,12 @@
-### Prospectus
+# Prospectus
 Title: “Creating and analyzing heat maps for soccer data”
 Team: Christian Gerner, Amir H. Ebrahimzadeh, Cameron Helme, Edward Johnson, Eli Anderson
 ## Team Description #todo
-# Cameron Helme: 
+### Cameron Helme: 
 Cameron is a Computer Science student at Grand Valley State University who is currently searching for employment in the software engineering field. His strength lies in writing software in languages such as C, Java, and Python. Cameron has some experience with back-end web development using PHP and NoSQL databases, as well as limited experience in front end development using frameworks such as React and VueJS.
 
 ## Anticipation of Growth Areas
-# Cameron Helme: 
+### Cameron Helme: 
 Although I am very interested in machine learning, I have not studied it beyond a theoretical level. I am excited to learn how to implement machine learning algorithms to a specific application. I am also not very experienced in UI design, which seems to be a key aspect of our project. I plan to learn more about each of these things as we move forward with development.
 ## Project Description
 General Idea
