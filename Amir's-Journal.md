@@ -6,6 +6,7 @@
 The date should be read as the following "YYYYMMDD", which means "Year, Month, Day". So for example: "20190101" is the "1 January 2019".
 
 The number after the "~" represents the hours of work invested on the tasks on that day. 
+
 ---
 
 ### Wednesday 20190828 ~ 0.5:
