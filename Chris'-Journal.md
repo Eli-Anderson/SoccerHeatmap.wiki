@@ -1,7 +1,7 @@
 # Progress Journal
 ## Christian Gerner
 ```
-public static void bla{}
+code format
 ```
 ---
 ### NOTES:
@@ -11,7 +11,10 @@ The Number after the "~" represents the hours of work invested on the tasks on t
 ---
 
 ### Wednesday 20190828 ~ 0.5:
-* Created a Google-Docs-document for an easy access to a consistent prospectus for everyone in the team.
+* worked onthea Google-Docs-document for the prospectus.
 
 ### Wednesday 20190904 ~ 1.5:
 * Updated prospectus document with general and personal information.
+
+### Thursday 20190905 ~ 1:
+* First Skype-Meeting and discussion about the settings for the project, as well as first thoughs of how to do it.
