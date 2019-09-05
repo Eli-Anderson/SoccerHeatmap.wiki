@@ -9,8 +9,11 @@ The number after the "~" represents the hours of work invested on the tasks on t
 
 ---
 
-### Wednesday 20190828 ~ 0.5:
+## Wednesday 20190828 ~ 0.5:
 * Created a Google-Docs-document for an easy access to a consistent prospectus for everyone in the team.
 
-### Wednesday 20190904 ~ 1.5:
+## Wednesday 20190904 ~ 1.5:
 * Updated prospectus document with general and personal information.
+
+## Thursday 20190905 ~ 1.0:
+* First Skype-Meeting and discussion about the general setting of the project, as well as the first considerations of how to approach it.
