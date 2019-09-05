@@ -5,7 +5,7 @@
 -Created slack group, invited members, some initial discussion about the project.
 
 ### 9/4/19 (1 Hour)
--Add bio and goals to the prospectus
+-Add personal bio and goals to the prospectus
 
 
 ### 9/5/19 (1 Hour)
