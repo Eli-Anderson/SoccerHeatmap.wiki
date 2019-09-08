@@ -5,7 +5,7 @@
 Title: “Creating and analyzing heat maps for soccer data”
 Team: Christian Gerner, Amir H. Ebrahimzadeh, Cameron Helme, Edward Johnson, Eli Anderson
 
-## Team Description #todo
+## Team Description
 
 ### Cameron Helme: 
 Cameron is a Computer Science student at Grand Valley State University who is currently searching for employment in the software engineering field. His strength lies in writing software in languages such as C, Java, and Python. Cameron has some experience with back-end web development using PHP and NoSQL databases, as well as limited experience in front end development using frameworks such as React and VueJS.
@@ -19,11 +19,10 @@ Christian is  a Computer Science student at the University Of Applied Sciences H
 ### Eli Anderson:
 Eli is a Computer Science student at Grand Valley State University. He has experience in full-stack web development, including working with NodeJS backends, MySQL databases, and React and Bootstrap frontend libraries. He likes working with UI and UX, but also enjoys server programming. Eli is proficient in JavaScript, but also has experience with Java, Python, and C.
 
-
 ### Edward Johnson:
 Edward is a Computer Science student at Grand Valley State university. He has experience with Java, Python, C, SQL databases, NoSQL databases, network programming, and using R for statistical analysis. His strength are adaptability to new languages and tools and application of problem solving to meet project goals. 
 
-## Anticipation of Growth Areas #todo
+## Anticipation of Growth Areas
 
 ### Cameron Helme: 
 Although I am very interested in machine learning, I have not studied it beyond a theoretical level. I am excited to learn how to implement machine learning algorithms to a specific application. I am also not very experienced in UI design, which seems to be a key aspect of our project. I plan to learn more about each of these things as we move forward with development.
@@ -42,21 +41,23 @@ I am interested in how our program will be able to pull and use information from
 
 ## Project Description
 
-General Idea
+General Idea:
 Due to the fact that nowadays soccer games are electronically recorded and encoded more and more often, this project aims the target of visualizing many important occurring events in a soccer game on a heat map. These events include fouls, shot on goal or corner kicks which build the foundation for more subtle and detailed analysis.
 The encoded data will be pulled from publicly available databases, i. e. on “Kaggle” (e.g. “Football events”, “European soccer database supplementary”). One relational database with cleaned and uploaded data will be made accessible for the usage for this project. Recorded data may include match, teams, type of event, players involved in event, position of event on the field and much more.
 
 The concrete idea is to generate a plot of all events in a single game (or for a single team over several games) such that a heat map like display of events on the field is created. Both the type of event as well as the player involved in the event shall be made visible in some easy to interpret way. The ultimate goal of this display would be to conclude information about team tactics such as starting formation (e.g. 4-4-2 or 3-4-3 etc.) and which player has which position in the formation. This analysis could be automated or semi-automated. Since team formation information is available for some games, these could be used as training data in order to analyze the quality of the designed analysis algorithm.
 Technology-wise there are no specific requirements, the system should be using data from a relational database and database connection, as well as where to find which kind of information in the database, should be configurable.
 
-## Description of intended features/backlog #todo
+## Description of intended features/backlog
 
 App should be able to:
 * Retrieve data from API or database (Kaggle)
 * Sort data by different factors (teams, players, games, etc.)
 * Display this information in a user friendly manner
 
-## Anticipated Platform / Tooling #todo
+## Anticipated Platform / Tooling
+
+We intend to use Python for the back-end machine learning side of things, as well as a React framework for the front-end component of our app.
 
 ## Ethical considerations
 
