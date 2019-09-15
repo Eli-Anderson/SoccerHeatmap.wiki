@@ -7,10 +7,10 @@
 Our team has taken on the challenge of creating a web app capable of handling and analyzing pre-recorded FIFA data and providing a clean user interface for end-users to easily digest information about the game. This information will include (but is not limited to) who scores goals and where from, where penalties occur, and general player formations. The dataset is currently held in a relational database and will need to be connected to the app's backend.
 
 ### Languages
-The frontend of the web app will be written in the typical JavaScript, HTML, and CSS. The backend will make use of **INSERT LANGUAGE HERE!** 
+The frontend of the web app will be written in the typical JavaScript, HTML, and CSS. The backend will make use of python as there are many machine learning libraries available for it. 
 
 ### Frameworks, Libraries, and APIs
-We are planning to use React as our frontend library. React will provide us with pre-built components and should allow us to streamline UI development. We will make use of component libraries as needed, but we expect to use a heat-map library for helping with visually representing the data.
+We are planning to use React as our frontend library. React will provide us with pre-built components and should allow us to streamline UI development. We will make use of component libraries as needed, but we expect to use a heat-map library for helping with visually representing the data. (Details about machine learning libraries for python here, maybe?
 
 ### Code Repository Organization
 
@@ -21,7 +21,7 @@ We are planning to use React as our frontend library. React will provide us with
 ## Non‐Trivial Requirements
 
 ### Frontend UI
-
+The UI will provide the user with the ability to select select the type of event they want to see and filter by player, team, or match, and display the retrieved information to the user, using the locations from our dataset as the points on the map.
 ### Backend Data Analysis
 
 ## Wireframes
