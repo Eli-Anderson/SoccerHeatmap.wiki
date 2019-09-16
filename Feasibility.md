@@ -15,7 +15,7 @@ We are planning to use React as our frontend library. React will provide us with
 ### Code Repository Organization
 
 ### System Organization
-![](https://files.slack.com/files-pri/T35B1JAET-FNE9YFYQ5/diagram.png)
+![](https://i.ibb.co/2vFhnG4/diagram.png)
 ### Development
 
 ## Non‐Trivial Requirements
@@ -27,7 +27,7 @@ The UI will provide the user with the ability to select select the type of event
 ## Wireframes
 
 ### Home Page
-![](https://files.slack.com/files-pri/T35B1JAET-FNE9DP2N4/soccermap.png)
+![](https://i.ibb.co/Sy7qxF3/Soccermap.png)
 ### Match Analysis
 
 ## Non‐Trivial Requirements
