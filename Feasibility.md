@@ -15,7 +15,7 @@ We are planning to use React as our frontend library. React will provide us with
 ### Code Repository Organization
 
 ### System Organization
-
+![](https://files.slack.com/files-pri/T35B1JAET-FNE9YFYQ5/diagram.png)
 ### Development
 
 ## Non‐Trivial Requirements
@@ -27,5 +27,9 @@ The UI will provide the user with the ability to select select the type of event
 ## Wireframes
 
 ### Home Page
-
+![](https://files.slack.com/files-pri/T35B1JAET-FNE9DP2N4/soccermap.png)
 ### Match Analysis
+
+## Non‐Trivial Requirements
+### Sprint 1
+By the end of sprint 1, the user should be able to see a map of the soccer fields and select the filters for how they want to view their results. The developer should be able to retrieve data from our dataset and query specific results
