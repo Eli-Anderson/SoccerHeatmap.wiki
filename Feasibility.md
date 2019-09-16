@@ -28,6 +28,7 @@ The UI will provide the user with the ability to select select the type of event
 
 ### Home Page
 ![](https://i.ibb.co/Sy7qxF3/Soccermap.png)
+Selecting team should narrow the results for player and match to only players in that team and matches that team has played. If player is left alone, stats for the whole team will be shown, if match if left alone, all the team's games will be shown. 
 ### Match Analysis
 
 ## Deliverables and Milestones
