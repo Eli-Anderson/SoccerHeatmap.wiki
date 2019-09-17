@@ -1,6 +1,17 @@
 # Progress Journal
 ## Elijah Anderson
 
+### Tuesday 9/17/19:
+#### Hours – 0.5
+* Read through the feasibility report and PPT
+* Transferred over some info from PPT -> Github
+* Small updates to the feasibility report
+
+### Sunday 9/15/19:
+#### Hours – 0.5
+* Created base feasibility wiki doc
+* Filled out some basic info in the feasibility report
+
 ### Friday 8/30/19:
 #### Hours – 0.5
 * Created the repository
