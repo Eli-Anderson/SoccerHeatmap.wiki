@@ -33,4 +33,8 @@ Selecting team should narrow the results for player and match to only players in
 
 ## Deliverables and Milestones
 ### Sprint 1
-By the end of sprint 1, the user should be able to see a map of the soccer fields and select the filters for how they want to view their results. The developer should be able to retrieve data from our dataset and query specific results
+* As a user, I want to be able to see a map of a soccer field.
+* As a user, I want to select filters based on match events (Team, Player, Match, Event Type)
+* As a user, I want to be able to use the filters and see the raw data.
+* As a developer, I want to be able to retrieve the data from the database.
+* As a developer, I want to be able to query specific (filtered) data.
