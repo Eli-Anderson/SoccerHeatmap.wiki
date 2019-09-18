@@ -24,9 +24,9 @@ From the following _example libraries_ there will be a final setup by specific c
 * Matplotlib: is a very popular Python library for data visualization. Like Pandas, it is not directly related to Machine Learning.
 
 **Criteria:**
-1. The library provides functionalities to process raw data in .csv-format or from the relational database.
-2. The library supports visualisation of the data as a heat-map or other forms which can be easily tranlated into a heat-map.
-3. The library offers a functionalities for the integration in a layer-based software architeture.
+1. The library provides functionalities to process raw data in .csv format or from the relational database.
+2. The library supports visualization of the data as a heat-map or other forms which can be easily translated into a heat-map.
+3. The library offers a functionalities for the integration in a layer-based software architecture.
 
 In the light of the fact that we are not experienced in the field of machine learning yet, we will choose the actual library later based on our criteria. For the beginning we go with trial and error.
 
@@ -42,19 +42,17 @@ In the light of the fact that we are not experienced in the field of machine lea
 The UI will provide the user with the ability to select the type of event they want to see and filter by player, team, or match, and display the retrieved information to the user, using the locations from our dataset as the points on the map.
 ### Backend Data Analysis
 The analysis of the backend data will be executed by using Python Machine-Learning-libraries. Python provides many different libraries for that kind of work as mentioned in **"Frameworks, Libraries, and APIs"**.
-The datasets are received as raw data or requested from the relational database and are proccessed within the deep learning logic. The results are passed to the front-end UI by the API.
+The datasets are received as raw data or requested from the relational database and are processed within the deep learning logic. The results are passed to the front-end UI by the API.
 
 ## Wireframes
 
 ### Home Page
 ![](https://i.ibb.co/Sy7qxF3/Soccermap.png)
 Selecting team should narrow the results for player and match to only players in that team and matches that team has played. If player is left alone, stats for the whole team will be shown, if match if left alone, all the team's games will be shown. 
-### Match Analysis
 
 ## Deliverables and Milestones
 ### Sprint 1
 * As a user, I want to be able to see a map of a soccer field.
 * As a user, I want to select filters based on match events (Team, Player, Match, Event Type)
-* As a user, I want to be able to use the filters and see the raw data.
 * As a developer, I want to be able to retrieve the data from the database.
 * As a developer, I want to be able to query specific (filtered) data.
