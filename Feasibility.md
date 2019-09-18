@@ -23,7 +23,7 @@ We are planning to use React as our frontend library. React will provide us with
 ### Frontend UI
 The UI will provide the user with the ability to select select the type of event they want to see and filter by player, team, or match, and display the retrieved information to the user, using the locations from our dataset as the points on the map.
 ### Backend Data Analysis
-The analysis of the backend data will be executed by using Python Machine-Learning-libraries. Python provides many different libraries for that kind of work. From the following libraries there will be one selected by specific criteria which fit to the requirements of the project (Referring to this web-page "https://www.geeksforgeeks.org/best-python-libraries-for-machine-learning/" last call at 18-09-2019 11:02):
+The analysis of the backend data will be executed by using Python Machine-Learning-libraries. Python provides many different libraries for that kind of work. From the following _example libraries_ there will be a final setup by specific criteria which fit to the requirements of the project (Referring to this web-page "https://www.geeksforgeeks.org/best-python-libraries-for-machine-learning/" last call at 18-09-2019 11:02):
 * Numpy: is a very popular python library for large multi-dimensional array and matrix processing.
 * Scipy: contains different modules for optimization, linear algebra, integration and statistics
 * Scikit-learn: is one of the most popular ML libraries for classical ML algorithms.
