@@ -10,20 +10,9 @@ Our team has taken on the challenge of creating a web app capable of handling an
 The frontend of the web app will be written in the typical JavaScript, HTML, and CSS. The backend will make use of python as there are many machine learning libraries available for it. 
 
 ### Frameworks, Libraries, and APIs
-We are planning to use React as our frontend library. React will provide us with pre-built components and should allow us to streamline UI development. We will make use of component libraries as needed, but we expect to use a heat-map library for helping with visually representing the data. The PEP 305 API for python will be used to retrieve the data from the .csv file as needed. (Details about machine learning libraries for python here, maybe?)
+We are planning to use React as our frontend library. React will provide us with pre-built components and should allow us to streamline UI development. We will make use of component libraries as needed, but we expect to use a heat-map library for helping with visually representing the data. The PEP 305 API for python will be used to retrieve the data from the .csv file as needed.
 
-### Code Repository Organization
-
-### System Organization
-![](https://i.ibb.co/2vFhnG4/diagram.png)
-### Development
-
-## Non‐Trivial Requirements
-
-### Frontend UI
-The UI will provide the user with the ability to select select the type of event they want to see and filter by player, team, or match, and display the retrieved information to the user, using the locations from our dataset as the points on the map.
-### Backend Data Analysis
-The analysis of the backend data will be executed by using Python Machine-Learning-libraries. Python provides many different libraries for that kind of work. From the following _example libraries_ there will be a final setup by specific criteria which fit to the requirements of the project (Referring to this web-page "https://www.geeksforgeeks.org/best-python-libraries-for-machine-learning/" last call at 18-09-2019 11:02):
+From the following _example libraries_ there will be a final setup by specific criteria which fit to the requirements of the project (Referring to this web-page "https://www.geeksforgeeks.org/best-python-libraries-for-machine-learning/" last call at 18-09-2019 11:02):
 * Numpy: is a very popular python library for large multi-dimensional array and matrix processing.
 * Scipy: contains different modules for optimization, linear algebra, integration and statistics
 * Scikit-learn: is one of the most popular ML libraries for classical ML algorithms.
@@ -40,6 +29,19 @@ The analysis of the backend data will be executed by using Python Machine-Learni
 3. The library offers a functionalities for the integration in a layer-based software architeture.
 
 In the light of the fact that we are not experienced in the field of machine learning yet, we will choose the actual library later based on our criteria. For the beginning we go with trial and error.
+
+### Code Repository Organization
+
+### System Organization
+![](https://i.ibb.co/2vFhnG4/diagram.png)
+### Development
+
+## Non‐Trivial Requirements
+
+### Frontend UI
+The UI will provide the user with the ability to select select the type of event they want to see and filter by player, team, or match, and display the retrieved information to the user, using the locations from our dataset as the points on the map.
+### Backend Data Analysis
+The analysis of the backend data will be executed by using Python Machine-Learning-libraries. Python provides many different libraries for that kind of work. 
 
 ## Wireframes
 
