@@ -31,6 +31,7 @@ From the following _example libraries_ there will be a final setup by specific c
 In the light of the fact that we are not experienced in the field of machine learning yet, we will choose the actual library later based on our criteria. For the beginning we go with trial and error.
 
 ### Code Repository Organization
+The frontend and backend will be hosted on separate servers, allowing for more modularity between the two services (in addition to the backend being able to use Python libraries). This means that the frontend and backend code will be separated out into a separate directories within the repository. The frontend portion of the code will follow the typical Node/NPM directory structure, with `src` and `build` directories. The backend will simply be a Python server which will not need a `build` directory.
 
 ### System Organization
 ![](https://i.ibb.co/2vFhnG4/diagram.png)
