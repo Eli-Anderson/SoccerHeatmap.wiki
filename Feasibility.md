@@ -34,10 +34,12 @@ The analysis of the backend data will be executed by using Python Machine-Learni
 * Pandas: is a popular Python library for data analysis. It is not directly related to Machine Learning. As we know that the dataset must be prepared before training.
 * Matplotlib: is a very popular Python library for data visualization. Like Pandas, it is not directly related to Machine Learning.
 
-_Criteria_: 
+*Criteria: *
 1. The library provides functionalities to process raw data in .csv-format or from the relational database.
 2. The library supports visualisation of the data as a heat-map or other forms which can be easily tranlated into a heat-map.
 3. The library offers a functionalities for the integration in a layer-based software architeture.
+
+In the light of the fact that we are not experienced in the field of machine learning yet, we will choose the actual library later based on our criteria. For the beginning we go with trial and error.
 
 ## Wireframes
 
