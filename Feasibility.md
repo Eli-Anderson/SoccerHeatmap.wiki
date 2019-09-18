@@ -50,6 +50,9 @@ The datasets are received as raw data or requested from the relational database 
 ![](https://i.ibb.co/Sy7qxF3/Soccermap.png)
 Selecting team should narrow the results for player and match to only players in that team and matches that team has played. If player is left alone, stats for the whole team will be shown, if match if left alone, all the team's games will be shown. 
 
+## Division of Labour
+Camera, Edward, and Eli will work on the user interface while Amir and Christian will work on the backend, however these roles are not set in stone we may help eachother as needed.
+
 ## Deliverables and Milestones
 ### Sprint 1
 * As a user, I want to be able to see a map of a soccer field.
