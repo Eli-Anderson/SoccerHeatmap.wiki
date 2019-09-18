@@ -39,9 +39,10 @@ In the light of the fact that we are not experienced in the field of machine lea
 ## Non‐Trivial Requirements
 
 ### Frontend UI
-The UI will provide the user with the ability to select select the type of event they want to see and filter by player, team, or match, and display the retrieved information to the user, using the locations from our dataset as the points on the map.
+The UI will provide the user with the ability to select the type of event they want to see and filter by player, team, or match, and display the retrieved information to the user, using the locations from our dataset as the points on the map.
 ### Backend Data Analysis
-The analysis of the backend data will be executed by using Python Machine-Learning-libraries. Python provides many different libraries for that kind of work. 
+The analysis of the backend data will be executed by using Python Machine-Learning-libraries. Python provides many different libraries for that kind of work as mentioned in **"Frameworks, Libraries, and APIs"**.
+The datasets are received as raw data or requested from the relational database and are proccessed within the deep learning logic. The results are passed to the front-end UI by the API.
 
 ## Wireframes
 
