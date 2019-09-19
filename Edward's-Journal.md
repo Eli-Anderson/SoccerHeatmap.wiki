@@ -11,4 +11,11 @@
 ### 9/5/19 (1 Hour)
 -Prospectus conference call, some discussion on what technologies and tools to use for the project. 
 
+### 9/15/19 (1 Hour) 
+-helped prepare for presentation, feasibility report and project discussion
+### 9/16/19 (1 Hour) 
+-made UI wire-frame for feasibility report and explanation, more discussion
+### 9/19/19 (1 Hour) 
+-feasibility conference call, more project discussion and planning, updated UI wire-frame
+
 
