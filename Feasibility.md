@@ -45,6 +45,8 @@ The datasets are received as raw data or requested from the relational database 
 
 In the light of the fact that we are not experienced in the field of machine learning yet, we will choose the actual libraries later based on our questions. The libraries to be chosen should be able to provide functionalities for the integration in a layer-based software architecture. They also need to offer functionalities to process raw data in .csv format or from the relational database and writing into the database. For the beginning we go with trial and error.
 
+In our opinion it brings a huge advantage if the database can be accessed by the front-end and the back-end asynchronously and independently from each other. This means in particular that the database is updated after the back-end processed the raw data. It also means that the back-end is working on analysis all the time in the background creating new results and updating the database with these fresh results.
+
 ## Wireframes
 
 ### Home Page
