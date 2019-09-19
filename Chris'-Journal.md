@@ -18,3 +18,8 @@ The Number after the "~" represents the hours of work invested on the tasks on t
 
 ### Thursday 20190905 ~ 1:
 * First Skype-Meeting and discussion about the settings for the project, as well as first thoughs of how to do it.
+
+## Wednesday 20190914 ~ 4.5:
+* Meeting with Amir E. and discussing about the back-end-feasibility.
+* Finishing the feasibility document.
+* superficial research about AI, Machine Learning and Deep Learning.
