@@ -50,6 +50,7 @@ The datasets are received as raw data or requested from the relational database 
 ### Home Page
 ![](https://i.ibb.co/Y2hzMPY/Heatmap-Wireframe.png)
 (heatmap taken from https://www.reddit.com/r/soccer/comments/aammuh/cristiano_ronaldo_s_heatmap_of_the_season_so_far/)
+
 Selecting team should narrow the results for player and match to only players in that team and matches that team has played. If player is left alone, stats for the whole team will be shown, if match if left alone, all the team's games will be shown. 
 
 ## Division of Labour
