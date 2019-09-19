@@ -23,3 +23,8 @@ The Number after the "~" represents the hours of work invested on the tasks on t
 * Meeting with Amir E. and discussing about the back-end-feasibility.
 * Finishing the feasibility document.
 * superficial research about AI, Machine Learning and Deep Learning.
+
+## Thursday 20190919 ~ 3.5:
+* Second Skype-Meeting and presentation of the feasibility document.
+* Editing and updating the feasibility document.
+* Discussion about the technologies to be used for the back-end and the questions to be processed by the AI-processing-unit.
