@@ -27,8 +27,11 @@ From the following _example libraries_ there will be a final setup by specific c
 1. The library provides functionalities to process raw data in .csv format or from the relational database.
 2. The library supports visualization of the data as a heat-map or other forms which can be easily translated into a heat-map.
 3. The library offers a functionalities for the integration in a layer-based software architecture.
+**Question to be processed by the AI:**
+1. In which formation do the teams play and does the formation change during the game?
+2. From which area do the teams attempt a goal preferably?
 
-In the light of the fact that we are not experienced in the field of machine learning yet, we will choose the actual library later based on our criteria. For the beginning we go with trial and error.
+In the light of the fact that we are not experienced in the field of machine learning yet, we will choose the actual library later based on our criteria and the questions. For the beginning we go with trial and error.
 
 ### Code Repository Organization
 The frontend and backend will be hosted on separate servers, allowing for more modularity between the two services (in addition to the backend being able to use Python libraries). This means that the frontend and backend code will be separated out into a separate directories within the repository. The frontend portion of the code will follow the typical Node/NPM directory structure, with `src` and `build` directories. The backend will simply be a Python server which will not need a `build` directory.
