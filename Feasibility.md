@@ -27,6 +27,8 @@ From the following _example libraries_ there will be a final setup by specific c
 1. The library provides functionalities to process raw data in .csv format or from the relational database.
 2. The library supports visualization of the data as a heat-map or other forms which can be easily translated into a heat-map.
 3. The library offers a functionalities for the integration in a layer-based software architecture.
+
+
 **Question to be processed by the AI:**
 1. In which formation do the teams play and does the formation change during the game?
 2. From which area do the teams attempt a goal preferably?
