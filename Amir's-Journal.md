@@ -21,3 +21,7 @@ The number after the "~" represents the hours of work invested on the tasks on t
 ## Wednesday 20190914 ~ 3.5:
 * Meeting with Christian Gerner and discussing about the back-end-feasibility.
 * Finishing the feasibility document.
+
+## Thursday 20190919 ~ 2.5:
+* Second Skype-Meeting and presentation of the feasibility document.
+* Editing and updating the feasibility document and discussion about the technologies to be used for the back-end.
