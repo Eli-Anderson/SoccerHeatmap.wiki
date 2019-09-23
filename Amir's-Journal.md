@@ -27,6 +27,6 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Editing and updating the feasibility document.
 * Discussion about the technologies to be used for the back-end and the questions to be processed by the AI-processing-unit.
 
-## Monday 20190923 ~ 4.0:
+## Monday 20190923 ~ 3.0:
 * Discussions about the raw data to be proccessed.
-* 
+* Updating the feasibility document with notes about the approach.
