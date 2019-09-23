@@ -40,13 +40,42 @@ The UI will provide the user with the ability to select the type of event they w
 The analysis of the backend data will be executed by using Python Machine-Learning-libraries. Python provides many different libraries for that kind of work as mentioned in **"Frameworks, Libraries, and APIs"**.
 The datasets are received as raw data or requested from the relational database and are processed within the deep learning logic. The results are passed to the front-end UI by the API.
 
+---
 **Questions to be processed by the AI:**
 1. In which formation do the teams play and does the formation change during the game?
 2. From which area do the teams attempt a goal preferably?
+---
 
 In the light of the fact that we are not experienced in the field of machine learning yet, we will choose the actual libraries later based on our questions. The libraries to be chosen should be able to provide functionalities for the integration in a layer-based software architecture. They also need to offer functionalities to process raw data in .csv format or from the relational database and writing into the database. For the beginning we go with trial and error.
 
 In our opinion it brings a huge advantage if the database can be accessed by the front-end and the back-end asynchronously and independently from each other. This means in particular that the database is updated after the back-end processed the raw data. It also means that the back-end is working on analysis all the time in the background creating new results and updating the database with these fresh results.
+
+### Discussion About Database
+
+##### The First Question
+
+* The algorithm has to check the match lineup and continiously watch the game. The algorithm has to decide whether the setup has changed or no. In addition it should check on each substitution of players.
+* **Approach:**
+    1. Get the starting math lineup from the database.
+    2. Check on any substitution of players for the lineup.
+    3. Check after each break of the following for the lineup: Initialize with start of the game; After half break; On each goalkeeper kick out.
+
+##### The Second Question
+
+* The algorithm has to decide wheteher it was an goal attempt or not. There are two kinds of attempts we have to consider.
+* First and the easier one is the check for any event that costs any kind of break in the game, like fouls, or corners etc.
+* Second and more difficult to decide are attempts within the game flow without any breaks. We will try to make the algorithm check this on the posession of the goal keeper or very short posession of the ball for the team on their own half of the matchfield near their own goal. This should indicate a player defending the goal who is not the keeper.
+* As well as the scenarios described above in which players posess the ball in their own half of the matchfield followed by a rather slow paassing game within their own team plus high range shots in the oponnents half of the matchfield to a teammate, as this might be a counter strike.
+
+* **Approach:**
+    1. First and easiest, check for each scored goal, hence these are successful goal attempts. Save the position of the player who scored the goal, because that is also the position of the ball shortly before the goal attempt. This can be requested from the database.
+    2. Second and more diffuclt, the algorithm has to use its own processed events of goal attempts which were not successful and save them.
+    3. Process the preffered area of goal attempts from the data above and save them in the datebase.
+
+##### Conclusion
+
+* From that data we are able to get the position of each goal attempt process a result of the preferable area of the goal attempts.
+
 
 ## Wireframes
 
