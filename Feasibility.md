@@ -74,7 +74,7 @@ In our opinion it brings a huge advantage if the database can be accessed by the
 
 ##### Conclusion
 
-* From that data we are able to get the position of each goal attempt process a result of the preferable area of the goal attempts.
+* From that data we are hopefully able to get the position of each goal attempt process a result of the preferable area of the goal attempts.
 
 
 ## Wireframes
