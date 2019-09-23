@@ -68,7 +68,7 @@ In our opinion it brings a huge advantage if the database can be accessed by the
 * As well as the scenarios described above in which players posess the ball in their own half of the matchfield followed by a rather slow paassing game within their own team plus high range shots in the oponnents half of the matchfield to a teammate, as this might be a counter strike after a goal attempt.
 
 * **Approach:**
-    1. First and easiest, check for each scored goal, hence these are successful goal attempts. Save the position of the player who scored the goal, because that is also the position of the ball shortly before the goal attempt. This can be requested from the database.
+    1. First and easiest, check for each scored goal, hence these are successful goal attempts. Save the position of the player who scored the goal shortly before, because that is also the position of the ball while the goal attempt. This can be requested from the database.
     2. Second and more diffuclt, the algorithm has to use its own processed events of goal attempts which were not successful and save them.
     3. Process the preffered area of goal attempts from the data above and save them in the datebase.
 
