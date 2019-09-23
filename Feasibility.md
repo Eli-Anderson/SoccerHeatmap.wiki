@@ -63,7 +63,7 @@ In our opinion it brings a huge advantage if the database can be accessed by the
 ##### The Second Question
 
 * The algorithm has to decide wheteher it was an goal attempt or not. There are two kinds of attempts we have to consider.
-* First and the easier one is the check for any event that costs any kind of break in the game, like fouls, or corners etc.
+* First and the easier one is the check for any event that caused any kind of break in the game, like fouls, or corners etc.
 * Second and more difficult to decide are attempts within the game flow without any breaks. We will try to make the algorithm check this on the posession of the goal keeper or very short posession of the ball for the team on their own half of the matchfield near their own goal. This should indicate a player defending the goal who is not the keeper.
 * As well as the scenarios described above in which players posess the ball in their own half of the matchfield followed by a rather slow paassing game within their own team plus high range shots in the oponnents half of the matchfield to a teammate, as this might be a counter strike.
 
