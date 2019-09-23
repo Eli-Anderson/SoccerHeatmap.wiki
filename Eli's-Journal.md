@@ -1,6 +1,10 @@
 # Progress Journal
 ## Elijah Anderson
 
+### Monday 9/23/19:
+#### Hours – 0.5
+* Used create-react-app and created the initial frontend structure
+
 ### Tuesday 9/17/19:
 #### Hours – 0.5
 * Read through the feasibility report and PPT
