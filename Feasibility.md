@@ -27,7 +27,7 @@ From the following _example libraries_ there will be a final setup by specific c
 The frontend and backend will be hosted on separate servers, allowing for more modularity between the two services (in addition to the backend being able to use Python libraries). This means that the frontend and backend code will be separated out into a separate directories within the repository. The frontend portion of the code will follow the typical Node/NPM directory structure, with `src` and `build` directories. The backend will simply be a Python server which will not need a `build` directory.
 
 ### System Organization
-![](https://i.ibb.co/2vFhnG4/diagram.png)
+![Screen Shot 2019-09-22 at 11 17 28 PM](https://user-images.githubusercontent.com/35443172/65400843-86eaa880-dd92-11e9-9dee-b855611c39f6.png)
 
 ### Development
 
@@ -57,7 +57,7 @@ In our opinion it brings a huge advantage if the database can be accessed by the
 Selecting team should narrow the results for player and match to only players in that team and matches that team has played. If player is left alone, stats for the whole team will be shown, if match if left alone, all the team's games will be shown. 
 
 ## Division of Labour
-Camera, Edward, and Eli will work on the user interface while Amir and Christian will work on the backend, however these roles are not set in stone we may help eachother as needed.
+Cameron, Edward, and Eli will work on the user interface while Amir and Christian will work on the backend, however these roles are not set in stone we may help eachother as needed.
 
 ## Deliverables and Milestones
 ### Sprint 1
