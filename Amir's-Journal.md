@@ -26,3 +26,7 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Second Skype-Meeting and presentation of the feasibility document.
 * Editing and updating the feasibility document.
 * Discussion about the technologies to be used for the back-end and the questions to be processed by the AI-processing-unit.
+
+## Monday 20190923 ~ 4.0:
+* Discussions about the raw data to be proccessed.
+* 
