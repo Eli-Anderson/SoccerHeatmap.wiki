@@ -28,6 +28,7 @@ The frontend and backend will be hosted on separate servers, allowing for more m
 
 ### System Organization
 ![](https://i.ibb.co/2vFhnG4/diagram.png)
+![](https://mail-attachment.googleusercontent.com/attachment/u/3/?ui=2&ik=a86b651989&attid=0.1&permmsgid=msg-a:r-384683410296370687&th=16d5c2ece286ea3c&view=att&disp=inline&realattid=f_k0vuwcw40&saddbat=ANGjdJ_yxbon6xDAZZ8iZNXqJFkLZ6jTpbtbSSNi2pbV9s0u5H12X0itrjsXo8_Hi5scCx9tM1WXvWs3fLt82AEFNRoUtMI1iFwfLxS919lfp-hkAj48s1qeuk3wTL6yp4tj0NkCrMTNJI0WuITUTEjNlWx2p2TcPpCfdej4BQBsf3CfWpfoAcEkyA1vFYZYlzcX3o1PP8ppqpc4L_-dU-7k-wL-DnyVyqz00m1kXv6KZMRD7DIx3nLnc0wnzNrIcK8cz9Uio8DcrN-AfLKm01jjWsrwTwKXcEDsg32WJMlZt72SZot1QiY9rFVXqb74fe6PHVW7zGctxbICrbIKaStWulIZcj44F4z4ARUhkVXkC8ReMBFeZZgn5Gwyo0bWiFJMNVcz7YL3Yh8_IYwt_TBD3BVhoQPKFiBHdb85JlU1csyO0LCisFC00vBXp3U00mH7_ngCweou6bvPjaVydGBMdV1o-W_N5i8WS1F7bQVe1WYrq49Cewl-TRWfiehZajkSC4sKxsVVgTVJoIFQJbKzj-Q2Q_cDDFtY6B4UinNGUGhtMolmMLWAj8P18iohStEIgsd8jWi6yKq270ZGOSHrnZiF3rw_X0cOZe4YWHZ979e_kEsHwNMJW8HjX9GrcCMZqlJYZ9u49_iE8M3Xl6JxlojezNLtyiRdxS7xpRfYYq9FrrcwOlA5rTq6-qg)
 ### Development
 
 ## Non‐Trivial Requirements
