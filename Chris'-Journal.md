@@ -41,3 +41,4 @@ The Number after the "~" represents the hours of work invested on the tasks on t
 * Setting up backend Branch
 
 - [x] get rdy
+- [] not
