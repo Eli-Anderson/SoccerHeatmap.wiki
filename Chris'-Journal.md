@@ -3,6 +3,8 @@
 ```
 code format
 ```
+- [ ]
+- [x]
 ---
 ### NOTES:
 The date should be read as the following "YYYYMMDD", which means "Year, Month, Day". So for example: "20190101" is the "1 January 2019".
@@ -37,8 +39,5 @@ The Number after the "~" represents the hours of work invested on the tasks on t
 * Research on DeepLearning: examples with kaggle
 
 ## Friday 20190927 ~ 2.5:
-* Trial in Error: Coding Python
-* Setting up backend Branch
-
-- [x] get rdy
-- [ ] not
+* Trial Python
+* Setup backend branch
