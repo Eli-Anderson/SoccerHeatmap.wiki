@@ -37,4 +37,5 @@ The Number after the "~" represents the hours of work invested on the tasks on t
 * Research on DeepLearning: examples with kaggle
 
 ## Friday 20190927 ~ 2.5:
-* Trial in Error: Coding Python, Setup Git
+* Trial in Error: Coding Python
+[x] Setting up backend Branch
