@@ -38,5 +38,4 @@ The Number after the "~" represents the hours of work invested on the tasks on t
 
 ## Friday 20190927 ~ 2.5:
 * Trial in Error: Coding Python
-
-[x] Setting up backend Branch
+* Setting up backend Branch
