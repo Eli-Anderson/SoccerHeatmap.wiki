@@ -4,8 +4,8 @@
 code format
 ```
 
-- [ ] 
-- [x] 
+- [ ] checked
+- [x] unchecked
 ---
 ### NOTES:
 The date should be read as the following "YYYYMMDD", which means "Year, Month, Day". So for example: "20190101" is the "1 January 2019".
