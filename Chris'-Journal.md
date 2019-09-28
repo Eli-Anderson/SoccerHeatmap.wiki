@@ -42,3 +42,8 @@ The Number after the "~" represents the hours of work invested on the tasks on t
 ## Friday 20190927 ~ 2.5:
 * Trial Python
 * Setup backend branch
+
+## Saturday 20190928 ~ 3.5:
+* started classmodell
+* update backend branch
+* setup some class-Skeletons like cb_connection
