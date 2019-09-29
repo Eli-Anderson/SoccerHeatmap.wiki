@@ -44,6 +44,12 @@ The Number after the "~" represents the hours of work invested on the tasks on t
 * Setup backend branch
 
 ## Saturday 20190928 ~ 3.5:
-* started classmodell
+* started classmodel
 * update backend branch
 * setup some class-Skeletons like db_connection
+
+## Saturday 20190929 ~ 3.5:
+* updated classmodel
+* update backend branch
+* tried to get db_connection working
+* Updated and levelt with Amir for all technical platforms
