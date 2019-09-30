@@ -54,6 +54,6 @@ The Number after the "~" represents the hours of work invested on the tasks on t
 * tried to get db_connection working
 * Updated and levelt with Amir for all technical platforms
 
-## Monday 20190930 ~ 2:
+## Monday 20190930 ~ 3:
 * TRYING TO GET IN THE DATABASE !!!
 * No success don't know why!
