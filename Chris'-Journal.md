@@ -57,3 +57,6 @@ The Number after the "~" represents the hours of work invested on the tasks on t
 ## Monday 20190930 ~ 3:
 * TRYING TO GET IN THE DATABASE !!!
 * No success don't know why!
+
+## Tuesday 20191001 ~ 1:
+* Solved the DB issue, thanks to Prof. Kleiner
