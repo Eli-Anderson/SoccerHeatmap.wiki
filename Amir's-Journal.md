@@ -36,7 +36,8 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Writing first code in Python for the connection to the database.
 * Creating a domain class model for the back-end-logic.
 
-## Friday 20191004 ~ 3.5:
+## Friday 20191004 ~ 5.5:
 * Repairing the code for the connection to the database.
 * Finished the domain class model for the back-end-logic.
 * Wrote the Python code for the classes of the domain class model.
+* Wrote the Python code for the connection to the database.
