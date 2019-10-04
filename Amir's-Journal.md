@@ -25,7 +25,7 @@ The number after the "~" represents the hours of work invested on the tasks on t
 ## Thursday 20190919 ~ 3.5:
 * Second Skype-Meeting and presentation of the feasibility document.
 * Editing and updating the feasibility document.
-* Discussion about the technologies to be u sed for the back-end and the questions to be processed by the AI-processing-unit.
+* Discussion about the technologies to be used for the back-end and the questions to be processed by the AI-processing-unit.
 
 ## Monday 20190923 ~ 3.0:
 * Discussions about the raw data to be proccessed.
@@ -35,3 +35,6 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Discussing about the back-end-logic.
 * Writing first code in Python for the connection to the database.
 * Creating a domain model for the back-end-logic.
+
+## Friday 20191004 ~ 3.5:
+* Repairing the code for the connection to the database.
