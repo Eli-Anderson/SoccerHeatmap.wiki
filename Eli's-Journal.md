@@ -1,6 +1,14 @@
 # Progress Journal
 ## Elijah Anderson
 
+### Friday 10/4/19:
+#### Hours – 3
+* Installed MaterialUI for styling components
+* Created filter components for Event, Team, Player
+* Implemented state for filtering data
+* Implemented test/mock API calls for retrieving data
+
+
 ### Monday 9/23/19:
 #### Hours – 0.5
 * Used create-react-app and created the initial frontend structure
