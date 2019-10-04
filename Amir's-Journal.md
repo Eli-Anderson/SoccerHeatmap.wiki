@@ -39,3 +39,4 @@ The number after the "~" represents the hours of work invested on the tasks on t
 ## Friday 20191004 ~ 3.5:
 * Repairing the code for the connection to the database.
 * Finished the domain class model for the back-end-logic.
+* Wrote the Python code for the classes of the domain class model.
