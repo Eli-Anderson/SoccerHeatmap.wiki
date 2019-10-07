@@ -16,5 +16,11 @@ Setting up local workspace from git repo.
 ### 9/24/19 (1 Hour)
 Downloading and studying the raw Kaggle data.
 
+### 10/2/19 (1 Hour)
+Studying Hooks and React components.
 
-Total: 7.5 Hours
+### 10/5/19 (1 Hour)
+Contributing to the sprint 1 report and looking through updated code.
+
+
+Total: 9.5 Hours
