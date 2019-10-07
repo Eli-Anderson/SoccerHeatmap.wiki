@@ -61,6 +61,7 @@ The Number after the "~" represents the hours of work invested on the tasks on t
 ## Tuesday 20191001 ~ 1:
 * Solved the DB issue, thanks to Prof. Kleiner
 
-## Tuesday 20191004 ~ 3:
+## Tuesday 20191004 ~ 6:
 * Updated and finished the class model with Amir
 * Implemented the the logic core with Amir
+* getting the DB to work with Amir
