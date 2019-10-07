@@ -41,3 +41,7 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Finished the domain class model for the back-end-logic.
 * Wrote the Python code for the classes of the domain class model.
 * Wrote the Python code for the connection to the database.
+
+## Monday 20191007 ~ 2.0:
+* Writing back-end-part of the sprint-report for sprint 1.
+* Pollishing the queries.
