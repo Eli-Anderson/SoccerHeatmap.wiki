@@ -74,3 +74,5 @@ The Number after the "~" represents the hours of work invested on the tasks on t
 ## Wednesday 20191009 ~ 5:
 * Update the backparts for the Connector to acutally be good Code, yet not good commented
 * Adding some more functionality and Queries with Amir
+
+##Friday 20191011
