@@ -65,3 +65,12 @@ The Number after the "~" represents the hours of work invested on the tasks on t
 * Updated and finished the class model with Amir
 * Implemented the the logic core with Amir
 * getting the DB to work with Amir
+
+## Monday 20191007 ~ 3.5:
+* tests and remove of useless parts of the project
+* updating and finishing the Sprint Report
+* getting deeper into Python
+
+## Wednesday 20191009 ~ 5:
+* Update the backparts for the Connector to acutally be good Code, yet not good commented
+* Adding some more functionality and Queries with Amir
