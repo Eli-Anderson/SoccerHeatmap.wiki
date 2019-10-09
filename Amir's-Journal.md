@@ -46,3 +46,7 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Writing back-end-part of the sprint-report for sprint 1.
 * Writing the db_connection and db_factory Python modules.
 * Pollishing the queries.
+
+## Wednesday 20191009 ~ 4.0:
+* Writing join queries for the team.
+* Writing more code for the db_factory.
