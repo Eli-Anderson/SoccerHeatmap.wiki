@@ -79,3 +79,4 @@ The Number after the "~" represents the hours of work invested on the tasks on t
 * Defined API
 * Directories changed
 * Bug- and Errorfixing
+* implemented abstract classes
