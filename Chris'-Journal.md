@@ -75,8 +75,9 @@ The Number after the "~" represents the hours of work invested on the tasks on t
 * Update the backparts for the Connector to acutally be good Code, yet not good commented
 * Adding some more functionality and Queries with Amir
 
-## Friday 20191011 ~ 7:
+## Friday 20191011 ~ 7.5:
 * Defined API
 * Directories changed
 * Bug- and Errorfixing
 * implemented abstract classes
+* improving db_factory: still problems with fetching
