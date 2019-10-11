@@ -18,4 +18,12 @@
 ### 9/19/19 (1 Hour) 
 -feasibility conference call, more project discussion and planning, updated UI wire-frame
 
+###10/1/19
+ - learning web development, html, javascript, REACT (2 hours)
+###10/2/19
+ - learning web development, html, javascript, REACT (1 hour)
+###10/5/19
+ - project discussion, contributed to Sprint 1 report
+
+
 
