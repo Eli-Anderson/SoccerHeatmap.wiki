@@ -50,3 +50,6 @@ The number after the "~" represents the hours of work invested on the tasks on t
 ## Wednesday 20191009 ~ 4.0:
 * Writing join queries for the team.
 * Writing more code for the db_factory.
+
+## Friday 20191011 ~ 3.5:
+* Repairing the import error problems.
