@@ -51,5 +51,7 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Writing join queries for the team.
 * Writing more code for the db_factory.
 
-## Friday 20191011 ~ 3.5:
+## Friday 20191011 ~ 4.0:
 * Repairing the import error problems.
+* Refactoring directories.
+* Defined API from the perspective of the back-end-team.
