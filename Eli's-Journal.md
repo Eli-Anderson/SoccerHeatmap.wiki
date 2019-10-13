@@ -1,6 +1,21 @@
 # Progress Journal
 ## Elijah Anderson
 
+### Sunday 10/3/19:
+#### Hours – 0.5
+* Chatted with Edward and got a status report on his Issue he was working on
+* Helped Edward with some frontend coding
+* Assigned a couple issues to help get things rolling
+* Sent a message to Cameron about making progress on the heatmap library
+
+### Friday 10/11/19:
+#### Hours – 1
+* Spoke with the frontend team about switching roles in the team
+* Chatted with Chris about backend progress
+* Added several new Issues to ZenHub for this sprint and future sprints
+* Talked with Edward about making progress this weekend
+
+
 ### Friday 10/4/19:
 #### Hours – 3
 * Installed MaterialUI for styling components
