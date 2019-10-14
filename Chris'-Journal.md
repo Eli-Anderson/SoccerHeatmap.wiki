@@ -81,3 +81,9 @@ The Number after the "~" represents the hours of work invested on the tasks on t
 * Bug- and Errorfixing
 * implemented abstract classes
 * improving db_factory: still problems with fetching
+
+## Sunday 20191013 ~ 1:
+* improving some of the implementations
+
+## Monday 20191014 ~ 1:
+* Testing the public DB Connection and prepare the configs to use it
