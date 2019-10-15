@@ -1,7 +1,12 @@
 # Progress Journal
 ## Elijah Anderson
 
-### Sunday 10/3/19:
+### Monday 10/14/19:
+#### Hours - 0.5
+* Chatted with Ed again; looked over his PR
+* Approved Ed's PR after he updated with fixed formatting
+
+### Sunday 10/13/19:
 #### Hours – 0.5
 * Chatted with Edward and got a status report on his Issue he was working on
 * Helped Edward with some frontend coding
