@@ -2,12 +2,13 @@
 ## Elijah Anderson
 
 ### Wednesday 10/16/19:
-#### Hours – 1.5
+#### Hours – 2
 * Created several new issues for future sprints
 * Created a new goal for this sprint (I figured we could make a little more progress before the sprint is technically over)
 * Began working on passing dummy data through to a blank heatmap component
 * Began working on Sprint 2 report
 * Communicated with frontend team on progress and goals for today
+* Created Sprint 2 PR. Closed issues.
 
 ### Monday 10/14/19:
 #### Hours - 0.5
