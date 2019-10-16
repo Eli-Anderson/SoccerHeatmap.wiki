@@ -55,3 +55,14 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Repairing the import error problems.
 * Refactoring directories.
 * Defined API from the perspective of the back-end-team.
+
+## Tuesday 20191015 ~ 1.0:
+* Refactoring API.
+* Researching for the tuple issue.
+
+## Wednesday 20191009 ~ 6.0:
+* Solving the tuple in list problem in the db_factory module.
+* Writing all functionalities for the the API in the db_factory module.
+* Refactoring code.
+* Commenting the modules and the defined functions in them.
+* Creating some parts of the code.
