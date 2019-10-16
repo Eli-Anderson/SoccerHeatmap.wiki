@@ -87,3 +87,12 @@ The Number after the "~" represents the hours of work invested on the tasks on t
 
 ## Monday 20191014 ~ 1:
 * Testing the public DB Connection and prepare the configs to use it
+
+## Tuesday 20191015 ~ 1:
+* Reseach on Python immutable cast-problems within the cx_driver
+
+## Wednesday 20191016 ~ :
+*Improving the API with Amir
+*Defining better Tasks for the Scrum backlog
+*burndown-chart
+*Writing the Sprint2 Report
