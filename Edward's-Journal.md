@@ -19,11 +19,22 @@
 -feasibility conference call, more project discussion and planning, updated UI wire-frame
 
 ### 10/1/19
- - learning web development, html, javascript, REACT (2 hours)
+ -learning web development, html, javascript, REACT (2 hours)
 ### 10/2/19
- - learning web development, html, javascript, REACT (1 hour)
+ -learning web development, html, javascript, REACT (1 hour)
 ### 10/5/19
- - project discussion, contributed to Sprint 1 report
+  -project discussion, contributed to Sprint 1 report (1 hour)
+### 10/12/19
+   -initial work on inserting soccer map image into the front-end UI(1 hour)
+### 10/13/19
+   -properly formatted the image according to Eli's advice(2 hour)
+### 10/14/19
+   -cleaned up formatting on the app.js file according to Eli's instruction(half an hour)
+### 10/16/19
+   -helped prepare for sprint 2 presentation, general project discussion(1 hour)
+
+
+
 
 
 
