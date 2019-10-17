@@ -39,4 +39,5 @@ I suspect that we may need some changes in the filters and data routing to the H
 We would like to get the Heatmap component up and running and get some kind of visual representation of the real data (even if not entirely accurate).
 
 
-## burn-down-chart
+## Burndownchart_Sprint_2
+![Burndownchart_Sprint_2](https://github.com/Eli-Anderson/SoccerHeatmap/blob/master/burndown_sprint_2.png)
