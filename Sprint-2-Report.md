@@ -18,15 +18,20 @@ The frontend team had wished to complete the following general tasks:
 * Begin the connection to the database to retrieve real data
 
 ### Progress Reflection
+Backend:
+In this sprint the backend team has taken the lead in the API definition and just made it. This will be very for the API to live up some more time because it will likely has to be expanded to some point, as needs come in.
+Apart from that we were only facing technical issues, that were mostly demanded by the driver, python and oracle like some result sets that can't be used in their immutable state or oracle keywords as date that killed our queries.
 
+Frontend:
 We have made a point to be more communicative this sprint, and our progress (and teamwork) has seemed to improve. We have made progress in all of the intended tasks except the database connection, due to some unforeseen issues on the backend. We have found a suitable library for the Heatmap component in heatmap.js although we will need to create a wrapper component in order to use this library. A map of the soccer field has been added to the app as a grid item, formatted so it is centered and below the dropboxes for data selection, and is of appropriate size. **add more here**
 
 ### Future Progress
 
 Our next sprint will begin tying the frontend and backend together. As the backend team works on completing the API, the frontend team will be able to use that API to replace our dummy fetch functions and begin working with real data and making modifications as needed. 
+
 Backend:
 The API implementation will progress by at least two groups in Sprint 3 providing all important data to the frontend. We're quite optimistic to even finish the defined API within the next sprint but can't guarantee the implementation of the whole API, because it will likely change somehow in the future.
-In addition
+In addition we will bring the logic to at least an usable status and setup a test class in Sprint 3.
 
 Frontend:
 I suspect that we may need some changes in the filters and data routing to the Heatmap component due to the real data being formatted differently as originally expected.
