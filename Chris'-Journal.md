@@ -91,7 +91,7 @@ The Number after the "~" represents the hours of work invested on the tasks on t
 ## Tuesday 20191015 ~ 1:
 * Reseach on Python immutable cast-problems within the cx_driver
 
-## Wednesday 20191016 ~ :
+## Wednesday 20191016 ~ 7:
 *Improving the API with Amir
 *Defining better Tasks for the Scrum backlog
 *burndown-chart
