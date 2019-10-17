@@ -22,5 +22,11 @@ Studying Hooks and React components.
 ### 10/5/19 (1 Hour)
 Contributing to the sprint 1 report and looking through updated code.
 
+### 10/14/19 (1 Hour)
+Researching heatmap libraries.
 
-Total: 9.5 Hours
+### 10/16/19 (1 Hour)
+Researching heatmap libraries and recording results.
+
+
+Total: 11.5 Hours
