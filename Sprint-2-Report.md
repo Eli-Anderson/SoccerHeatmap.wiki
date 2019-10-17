@@ -16,7 +16,7 @@ The frontend team had wished to complete the following general tasks:
 
 ### Progress Reflection
 
-We have made a point to be more communicative this sprint, and our progress (and teamwork) has seemed to improve. We have made progress in all of the intended tasks except the database connection, due to some unforeseen issues on the backend. We have found a suitable library for the Heatmap component........ A map of the soccer field has been added to the app as a grid item, formatted so it is centered and below the dropboxes for data selection, and is of appropriate size. **add more here**
+We have made a point to be more communicative this sprint, and our progress (and teamwork) has seemed to improve. We have made progress in all of the intended tasks except the database connection, due to some unforeseen issues on the backend. We have found a suitable library for the Heatmap component in heatmap.js although we will need to create a wrapper component in order to use this library. A map of the soccer field has been added to the app as a grid item, formatted so it is centered and below the dropboxes for data selection, and is of appropriate size. **add more here**
 
 ### Future Progress
 
