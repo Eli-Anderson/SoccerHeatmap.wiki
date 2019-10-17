@@ -41,3 +41,5 @@ We would like to get the Heatmap component up and running and get some kind of v
 
 ## Burndownchart_Sprint_2
 ![Burndownchart_Sprint_2](https://github.com/Eli-Anderson/SoccerHeatmap/blob/master/burndown_sprint_2.png)
+*Explanation:
+We do know that this is not a good accomplishment of scrum so far for mostly a lack of timemanagement. In our opinion this origins from the problem within Sprint 1. But we are quiete optimistic, that we will have improved in the next sprint.
