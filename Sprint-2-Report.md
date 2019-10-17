@@ -2,6 +2,10 @@
 
 ## Backend
 
+The backend team (Amir, Christian) had to change their objectives on the second sprint due to the bad progression of the project as well as to catch up some requierements from the feasibility, such as getting the API done.
+For thus our goal was to finish the definition of the API as well as to get progress on it. Therefore we defined actual tasks like implementation of the first API group related to the names of API funktions.
+For Sprint 3 we will go on for the API implmentation, so the frontend team can use the data and focus on the GUI, and will setup at least the next two groups. In addition we'll get the logic backbone to at least a usable status.
+
 ## Frontend
 
 The frontend team (Eli, Cameron, Ed) have restructured in hopes of providing a more organized workflow. The previous sprint was too vague and little progress was made, so Eli has taken the place of a "tech lead" who will provide instruction and support for tasks and issues throughout the sprints.
