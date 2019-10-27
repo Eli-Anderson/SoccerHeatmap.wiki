@@ -96,3 +96,14 @@ The Number after the "~" represents the hours of work invested on the tasks on t
 *Defining better Tasks for the Scrum backlog
 *burndown-chart
 *Writing the Sprint2 Report
+
+## Thursday 20191024 ~ 2:
+* Research on Python Containers
+
+## Sunday 20191027 ~ 6:
+* Setup API
+* Try to setup the Flask-Container
+* installing node.js and trying to patch togther frontend and backend
+* starting sprint report
+* setting up json translater
+
