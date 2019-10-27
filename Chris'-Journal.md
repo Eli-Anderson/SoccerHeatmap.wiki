@@ -106,4 +106,5 @@ The Number after the "~" represents the hours of work invested on the tasks on t
 * installing node.js and trying to patch togther frontend and backend
 * starting sprint report
 * setting up json translater
+* update Issues
 
