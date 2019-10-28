@@ -1,6 +1,12 @@
 # Progress Journal
 ## Elijah Anderson
 
+### Sunday 10/27/19:
+#### Hours – 1.5
+* Worked on creating the Heatmap.js wrapper component and overlaying it on the field image
+* Updated the field image to one without a watermark
+* Spoke about progress this sprint and what needs to be done next
+
 ### Wednesday 10/16/19:
 #### Hours – 2.5
 * Created several new issues for future sprints
