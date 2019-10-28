@@ -66,3 +66,7 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Refactoring code.
 * Commenting the modules and the defined functions in them.
 * Creating some parts of the code.
+
+## Monday 20191028 ~ 3.0:
+* Testing on the ReactJS-Framework of the front-end.
+* Working on a solution for the integration of the back-end and the front-end.
