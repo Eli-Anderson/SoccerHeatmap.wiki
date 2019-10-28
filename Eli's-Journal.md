@@ -1,6 +1,12 @@
 # Progress Journal
 ## Elijah Anderson
 
+### Monday 10/28/19:
+#### Hours – 1.5
+* Continued with wrapper component
+* Tested random data with Heatmap wrapper
+* Merged test branch and help get the backend branch merged so Amir & Chris can test their API
+
 ### Sunday 10/27/19:
 #### Hours – 1.5
 * Worked on creating the Heatmap.js wrapper component and overlaying it on the field image
