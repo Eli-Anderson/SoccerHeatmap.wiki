@@ -3,6 +3,7 @@
 
 ### Wednesday 10/30/19:
 #### Hours – 1
+* Filled out team evaluations
 * Tried to test the backend makeshift API endpoint by installing the Oracle dependency, but ran into errors
 * Tried to see if Amir/Chris could send us some sample data in the form that it will eventually be in so we can continue testing the frontend
 
