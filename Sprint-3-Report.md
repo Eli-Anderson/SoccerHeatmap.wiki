@@ -1,13 +1,20 @@
 # Sprint 2 Report
 
-## Backend Reflection
+### Reflection
+
+**Backend**
 
 
-## Frontend Reflection
+**Frontend**
 
 The frontend team (Eli, Cameron) have again restructured due to Ed dropping out of the team. We felt that we were not used to our full potential this sprint due to backups related to the database API (technical issues). We believe that once we are able to retrieve the data (and no longer have to rely on meaningless dummy data) we will be able to customize our components and begin _really_ visualizing the data.
 
 ### Intended Progress
+
+**Backend**
+
+
+**Frontend**
 
 The frontend team had wished to complete the following general tasks:
 * Update the field image
@@ -15,20 +22,22 @@ The frontend team had wished to complete the following general tasks:
 * Begin updating the components to use the database API rather than dummy fetches
 
 ### Progress Reflection
-*Backend:*
+**Backend**
 
 
-*Frontend:*
+**Frontend**
+
 As mentioned, the frontend team was not able to make as much progress as desired. Although the API is not 100% up-and-running, some work was still completed. The frontend team began working on getting the backend into a testable state (running the flask server with Oracle library). In addition, some minor features and tweaks were added to the frontend, including a loading state that changes depending on whether or not the Heatmap is fetching data or not – which is visualized with a loading bar. The soccer field image has also been updated to a cleaner version. More documentation has been added to the frontend code, pointing out which portions are related to the 'dummy' fetches and will need to be replaced in the next sprint.
 
 ### Future Progress
 
 *** brief explanation of overall future progress ***
 
-*Backend:*
+**Backend**
 
 
-*Frontend:*
+**Frontend**
+
 We plan on helping Amir and Chris get the API to a testable state, before any further work is done on the frontend. This has turned into a top priority issue. Once the API is running and we are able to retrieve data, our next priority is replacing the dummy fetches with requests to the API. Next, we need to make sure that all of the data routing set up (filtering data based on which dropdown-items are selected) properly works with the real data.
 
 If this is all done in a timely manner, we will begin processing the data into a format that the Heatmap component expects (x,y coordinates).
