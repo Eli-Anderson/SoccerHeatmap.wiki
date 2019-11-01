@@ -108,3 +108,14 @@ The Number after the "~" represents the hours of work invested on the tasks on t
 * setting up json translater
 * update Issues
 
+## Monday 20191028 ~ 4:
+* Tasks for Sprint 4
+* minor fixes
+* finish the flask-container
+
+## Friday 20191101 ~ 4:
+* setup flask routing
+* link all available functions into api
+* burndownchart
+* backend report for sprint report
+* merging
