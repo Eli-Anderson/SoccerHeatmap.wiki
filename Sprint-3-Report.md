@@ -4,6 +4,7 @@
 
 **Backend**
 
+The backend team (Christian, Amir) implemented all functionalities of the API. Upcoming issues with the database connections are now solved completely. We are able to request data from the database. The main task with highest priority  right now and for the next weeks would be the integration of the frontend and the backend. This will probably also be the most difficult part of the project.
 
 **Frontend**
 
