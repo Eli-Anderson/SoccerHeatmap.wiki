@@ -43,8 +43,6 @@ As mentioned, the frontend team was not able to make as much progress as desired
 
 ### Future Progress
 
-*** brief explanation of overall future progress ***
-
 **Backend**
 
 After the integration is finished, the final part of the project needs to be tackled which will be the machine learning part and the heart of the project. There may be some additional functionalities needed in the API. Those will be created if necessary. 
@@ -60,4 +58,4 @@ If this is all done in a timely manner, we will begin processing the data into a
 
 # Problems:
 As what can be seen through the report the team has not fully achieved the goal of getting everything together - this includes the team as well. We act still too seperated and are very well aware of this. 
-this must come to an end within the next sprint as it concerns the merge of the splittet branches. Therefore the next report will not have splitted frontend/backend sections but present the project as one.
+this must come to an end within the next sprint as it concerns the merge of the split branches. Therefore the next report will not have split frontend/backend sections but present the project as one.
