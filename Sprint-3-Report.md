@@ -57,3 +57,7 @@ If this is all done in a timely manner, we will begin processing the data into a
 
 ## Burndownchart_Sprint_3
 ![Burndownchart_Sprint_3](https://github.com/Eli-Anderson/SoccerHeatmap/blob/master/brundown_sprint_3.png)
+
+# Problems:
+As what can be seen through the report the team has not fully achieved the goal of getting everything together - this includes the team as well. We act still too seperated and are very well aware of this. 
+this must come to an end withing the next sprint as it concerns the merge of the splittet branches.
