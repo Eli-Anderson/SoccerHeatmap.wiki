@@ -14,6 +14,13 @@ The frontend team (Eli, Cameron) have again restructured due to Ed dropping out 
 
 **Backend**
 
+The backend team intended the following goals to be achieved:
+* Completing the API with all its functionalities.
+* Writing the documentation about all the modules.
+* Building a server with routing ability.
+* Integrating the frontend and the backend
+* Responding with JSON via API.
+
 
 **Frontend**
 
@@ -23,8 +30,10 @@ The frontend team had wished to complete the following general tasks:
 * Begin updating the components to use the database API rather than dummy fetches
 
 ### Progress Reflection
+
 **Backend**
 
+The backend team was successful with all the mentioned intended goals except the integration of the frontend and the backend part. Some of the documentation needs to be polished.
 
 **Frontend**
 
