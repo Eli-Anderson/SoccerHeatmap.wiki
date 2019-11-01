@@ -56,4 +56,4 @@ We plan on helping Amir and Chris get the API to a testable state, before any fu
 If this is all done in a timely manner, we will begin processing the data into a format that the Heatmap component expects (x,y coordinates).
 
 ## Burndownchart_Sprint_3
-![Burndownchart_Sprint_3](https://github.com/Eli-Anderson/SoccerHeatmap/blob/master/burndown_sprint_3.png)
+![Burndownchart_Sprint_3](https://github.com/Eli-Anderson/SoccerHeatmap/blob/master/burndownchart_sprint_3.png)
