@@ -33,7 +33,9 @@ The frontend team had wished to complete the following general tasks:
 
 **Backend**
 
-The backend team was successful with all the mentioned intended goals except the integration of the frontend and the backend part. Some of the documentation needs to be polished.
+The backend team was successful with all the mentioned intended goals except the integration of the frontend and the backend part. Some of the documentation needs to be polished. The main problems lied within the task of getting the built server running and setting the paths correctly, but now everything on that matter works perfectly fine.
+
+In Conclusion the issues were fairly limited this time except with the integration.
 
 **Frontend**
 
@@ -45,6 +47,7 @@ As mentioned, the frontend team was not able to make as much progress as desired
 
 **Backend**
 
+After the integration is finished, the final part of the project needs to be tackled which will be the machine learning part and the heart of the project. There may be some additional functionalities needed in the API. Those will be created if necessary. 
 
 **Frontend**
 
