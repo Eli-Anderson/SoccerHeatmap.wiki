@@ -59,3 +59,4 @@ If this is all done in a timely manner, we will begin processing the data into a
 # Problems:
 As what can be seen through the report the team has not fully achieved the goal of getting everything together - this includes the team as well. We act still too seperated and are very well aware of this. 
 this must come to an end within the next sprint as it concerns the merge of the split branches. Therefore the next report will not have split frontend/backend sections but present the project as one.
+The burndown chart does not show even half of the completed tasks, as we used it wrong - next time it will be totally correct as we will assign the tasks correctly to their milestones and update them.
