@@ -70,3 +70,7 @@ The number after the "~" represents the hours of work invested on the tasks on t
 ## Monday 20191028 ~ 3.0:
 * Testing on the ReactJS-Framework of the front-end.
 * Working on a solution for the integration of the back-end and the front-end.
+
+## Friday 20191101 ~ 0.75:
+* Writing the backend part of the sprint 3 report.
+
