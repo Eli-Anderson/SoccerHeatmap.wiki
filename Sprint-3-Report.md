@@ -42,3 +42,6 @@ As mentioned, the frontend team was not able to make as much progress as desired
 We plan on helping Amir and Chris get the API to a testable state, before any further work is done on the frontend. This has turned into a top priority issue. Once the API is running and we are able to retrieve data, our next priority is replacing the dummy fetches with requests to the API. Next, we need to make sure that all of the data routing set up (filtering data based on which dropdown-items are selected) properly works with the real data.
 
 If this is all done in a timely manner, we will begin processing the data into a format that the Heatmap component expects (x,y coordinates).
+
+## Burndownchart_Sprint_3
+![Burndownchart_Sprint_3](https://github.com/Eli-Anderson/SoccerHeatmap/blob/master/burndown_sprint_3.png)
