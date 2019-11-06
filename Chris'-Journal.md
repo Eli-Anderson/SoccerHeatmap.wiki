@@ -120,7 +120,7 @@ The Number after the "~" represents the hours of work invested on the tasks on t
 * backend report for sprint report
 * merging
 
-## Wednesday 20191106 ~ 5.0:
+## Wednesday 20191106 ~ 5:
 * Design the Heatmap, the usage and the needed data.
 * Finishing the functionalities provided by the API.
 * Adding dynamic search functionality to all string searches meaning that the string has only to be contained in the database to be shown.
