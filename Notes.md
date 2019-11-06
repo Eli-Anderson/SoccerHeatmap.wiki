@@ -2,9 +2,25 @@
 
 ----
 
-## 20191106
+#### 20191106
 
 ----
+
+## English
+
+### Heatmap resolution
+
+- Football field size: (45 x 69)
+- Up-scaling witch factor 25:
+  - Width: 45 * 25 = 1125
+  - Length: 69 * 25 = 1725
+- Up-scaling the intervals: Multiplication of the corresponding limits with factor 25.
+- Up-scaling the increments: Multiplication of the middle with square root of the scaling, so sqrt(25) = 5.
+
+#### Panel
+![Burndownchart_Sprint_2](https://github.com/Eli-Anderson/SoccerHeatmap/blob/master/tafelbild.jpg)
+
+## German
 
 ### Heatmap Auflösung
 
