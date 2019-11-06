@@ -77,4 +77,5 @@ The number after the "~" represents the hours of work invested on the tasks on t
 ## Wednesday 20191106 ~ 5.0:
 * Writing the API-documentation as Sphinx-documentation-commentary.
 * Finishing the functionalities provided by the API.
-
+* Writing the notes for the heat-map.
+* Adding the panel for the calculation of the up-scaling of the football field.
