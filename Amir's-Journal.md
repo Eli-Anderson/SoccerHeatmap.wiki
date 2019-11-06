@@ -79,3 +79,5 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Finishing the functionalities provided by the API.
 * Writing the notes for the heat-map.
 * Adding the panel for the calculation of the up-scaling of the football field.
+* Making every function of the db_factory case insensitive.
+* Adding dynamic search functionality to all string searches meaning that the string has only to be contained in the database to be shown.
