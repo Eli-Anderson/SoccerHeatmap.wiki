@@ -68,9 +68,13 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Creating some parts of the code.
 
 ## Monday 20191028 ~ 3.0:
-* Testing on the ReactJS-Framework of the front-end.
+* Testing on the React-Framework of the front-end.
 * Working on a solution for the integration of the back-end and the front-end.
 
 ## Friday 20191101 ~ 0.75:
 * Writing the backend part of the sprint 3 report.
+
+## Wednesday 20191106 ~ 5.0:
+* Writing the API-documentation as Sphinx-documentation-commentary.
+* Finishing the functionalities provided by the API.
 
