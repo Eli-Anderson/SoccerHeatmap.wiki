@@ -1,6 +1,13 @@
 # Progress Journal
 ## Elijah Anderson
 
+### Friday 11/8/19:
+#### Hours - 1.5
+* Added some comments to my test branch and pushed it out so Cameron (or anyone) can maybe make some progress on it
+* Created the issues in ZenHub for the tasks we planned on getting done this sprint
+   - Added some instructions to these issues to help us get them completed
+* Sent a lot of messages out to the team and Cameron to try to get everyone on the same page
+
 ### Thursday 11/7/19:
 #### Hours - 4
 * Solved the library issues when trying to run the backend server
