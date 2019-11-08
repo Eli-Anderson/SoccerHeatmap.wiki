@@ -1,6 +1,13 @@
 # Progress Journal
 ## Elijah Anderson
 
+### Thursday 11/7/19:
+#### Hours - 4
+* Solved the library issues when trying to run the backend server
+* Fixed some errors in backend api that would not allow testing
+* Worked on replacing dummy calls with real ones, but was running into issues where Flask does not support concurrent connections
+* Began looking over the backend API and noting what features we will probably need in the future
+
 ### Wednesday 10/30/19:
 #### Hours – 2
 * Filled out team evaluations
