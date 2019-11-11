@@ -1,6 +1,13 @@
 # Progress Journal
 ## Elijah Anderson
 
+### Sunday 11/10/19:
+#### Hours - 2
+* Fixed some issues in the backend API (typo and fixed the `/fouls` route)
+* Set up the frontend to use real data for a Player selector
+* Set up the player selector to fetch player foul data to the Heatmap
+* Set up the Heatmap to take data from the API and format it properly (add the proper structure, plus map the coordinates to the image size)
+
 ### Friday 11/8/19:
 #### Hours - 1.5
 * Added some comments to my test branch and pushed it out so Cameron (or anyone) can maybe make some progress on it
