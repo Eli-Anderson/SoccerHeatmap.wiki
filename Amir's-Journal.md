@@ -81,3 +81,10 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Adding the panel for the calculation of the up-scaling of the football field.
 * Making every function of the db_factory case insensitive.
 * Adding dynamic search functionality to all string searches meaning that the string has only to be contained in the database to be shown.
+
+## Tuesday 20191112 ~ 5.0:
+* Polishing API.
+* Correcting the "IS NOT NULL" constraints in the queries of the DB-factory-module.
+*
+*
+*
