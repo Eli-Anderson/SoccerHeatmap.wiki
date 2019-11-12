@@ -1,6 +1,12 @@
 # Progress Journal
 ## Elijah Anderson
 
+### Monday 11/11/19:
+#### Hours - 4
+* Fixed API to use multiple cursors and allow for concurrent connections
+* Some reorganizing of frontend code to make use of concurrent requests
+* Met with Chris, Amir, and Cameron to talk through issues and goals for the next couple days
+
 ### Sunday 11/10/19:
 #### Hours - 2
 * Fixed some issues in the backend API (typo and fixed the `/fouls` route)
