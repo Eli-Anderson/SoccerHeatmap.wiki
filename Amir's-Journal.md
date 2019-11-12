@@ -85,6 +85,6 @@ The number after the "~" represents the hours of work invested on the tasks on t
 ## Tuesday 20191112 ~ 5.0:
 * Polishing API.
 * Correcting the "IS NOT NULL" constraints in the queries of the DB-factory-module.
-*
-*
-*
+* Implementing all other event-type methods for the DB-factory-module.
+* Preparing the presentation for the next meeting.
+* 
