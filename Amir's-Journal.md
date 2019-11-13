@@ -82,7 +82,8 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Making every function of the db_factory case insensitive.
 * Adding dynamic search functionality to all string searches meaning that the string has only to be contained in the database to be shown.
 
-## Tuesday 20191112 ~ 5.0:
+## Tuesday 20191112 ~ 4.0:
 * Polishing API.
 * Correcting the "IS NOT NULL" constraints in the queries of the DB-factory-module.
 * Implementing all other event-type methods for the DB-factory-module.
+* Correcting syntax errors in the DB-factory-module.
