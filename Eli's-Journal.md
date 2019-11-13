@@ -8,6 +8,7 @@
 * Implemented more Event types for player data on Heatmap (with Chris' help on the backend)
 * Fixed issue where Event coordinates were inverted and scaled improperly
 * Closed out Sprint 4 issues
+* Created Sprint 5 issues
 
 ### Tuesday 11/12/19:
 #### Hours - 1
