@@ -1,6 +1,14 @@
 # Progress Journal
 ## Elijah Anderson
 
+### Wednesday 11/13/19:
+#### Hours - 2
+* Worked on Sprint 4 presentation
+* Fixed bug in Firefox causing crashes
+* Implemented more Event types for player data on Heatmap (with Chris' help on the backend)
+* Fixed issue where Event coordinates were inverted and scaled improperly
+* Closed out Sprint 4 issues
+
 ### Tuesday 11/12/19:
 #### Hours - 1
 * Worked on Sprint 4 presentation
