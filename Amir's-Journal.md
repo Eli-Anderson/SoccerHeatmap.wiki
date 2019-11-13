@@ -72,9 +72,9 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Working on a solution for the integration of the back-end and the front-end.
 
 ## Friday 20191101 ~ 0.75:
-* Writing the backend part of the sprint 3 report.
+* Writing the back-end part of the sprint 3 report.
 
-## Wednesday 20191106 ~ 5.0:
+## Wednesday 20191106 ~ 6.0:
 * Writing the API-documentation as Sphinx-documentation-commentary.
 * Finishing the functionalities provided by the API.
 * Writing the notes for the heat-map.
@@ -87,3 +87,7 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Correcting the "IS NOT NULL" constraints in the queries of the DB-factory-module.
 * Implementing all other event-type methods for the DB-factory-module.
 * Correcting syntax errors in the DB-factory-module.
+
+## Wednesday 20191113 ~ 4.0:
+* Finishing the back-end part of the presentation for the next meeting.
+*
