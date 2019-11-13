@@ -1,6 +1,11 @@
 # Progress Journal
 ## Elijah Anderson
 
+### Tuesday 11/12/19:
+#### Hours - 1
+* Worked on Sprint 4 presentation
+* Attempted to track down a bug that is causing random crashes for Chris
+
 ### Monday 11/11/19:
 #### Hours - 4
 * Fixed API to use multiple cursors and allow for concurrent connections
