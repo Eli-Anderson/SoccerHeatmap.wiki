@@ -28,5 +28,14 @@ Researching heatmap libraries.
 ### 10/16/19 (1 Hour)
 Researching heatmap libraries and recording results.
 
+### 10/25/19 (2 Hours)
+Learning necessary JS for React component building.
 
-Total: 11.5 Hours
+### 11/10/19 (1 Hour)
+Installing libraries to communicate with the database.
+
+### 11/12/19 (0.5 Hours)
+Working on Sprint Presentation.
+
+
+Total: 15 Hours
