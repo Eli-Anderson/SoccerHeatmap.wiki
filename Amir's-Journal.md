@@ -88,6 +88,6 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Implementing all other event-type methods for the DB-factory-module.
 * Correcting syntax errors in the DB-factory-module.
 
-## Wednesday 20191113 ~ 4.0:
+## Wednesday 20191113 ~ 2.0:
 * Finishing the back-end part of the presentation for the next meeting.
-*
+* Correcting the searching function for the matches between two teams.
