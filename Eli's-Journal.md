@@ -1,6 +1,10 @@
 # Progress Journal
 ## Elijah Anderson
 
+### Sunday 11/17/19:
+#### Hours - 1
+* Completed Player search bar
+
 ### Wednesday 11/13/19:
 #### Hours - 2
 * Worked on Sprint 4 presentation
