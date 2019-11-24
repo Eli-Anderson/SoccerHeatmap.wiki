@@ -1,6 +1,19 @@
 # Progress Journal
 ## Elijah Anderson
 
+### Saturday 11/23/19:
+#### Hours - 5
+* Continued work on the 'search by match' functionality
+   - Basically got this finished up. It required a bit of backend/API work.
+   - Currently only searches for home games, so we need to add in away games as well
+* Updated team on my progress
+* Reached out to Cameron to see if he has any progress or questions on his task
+
+### Wednesday 11/20/19:
+#### Hours - 2
+* Began working on implementing the 'search by match' functionality
+* Messaged team about functionality the API still needs (not much of a response)
+
 ### Sunday 11/17/19:
 #### Hours - 1
 * Completed Player search bar
