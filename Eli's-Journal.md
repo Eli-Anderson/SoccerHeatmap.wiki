@@ -1,6 +1,16 @@
 # Progress Journal
 ## Elijah Anderson
 
+### Tuesday 11/26/19:
+#### Hours - 4
+* Continued work on the 'search by match' functionality
+   - Completed this and created a PR
+   - Since no one was responding, I implemented the API functionality myself
+   - Fixed the API endpoint only returning home games (now returns home and away)
+* Fixed some odd bugs in the heatmap library (sizing issues due to the field image loading after the heatmap)
+* Updated the UI a bit
+* Created and started to work on the Sprint 5 Report
+
 ### Saturday 11/23/19:
 #### Hours - 5
 * Continued work on the 'search by match' functionality
