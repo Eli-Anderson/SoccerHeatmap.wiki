@@ -94,3 +94,4 @@ The number after the "~" represents the hours of work invested on the tasks on t
 
 ## Wednesday 20191127 ~ 5.0:
 * Fixing some incorrect SQL-statements in DB-factory-module.
+* Working on the API for finishing some new functionalities.
