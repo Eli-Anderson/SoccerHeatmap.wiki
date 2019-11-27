@@ -92,7 +92,8 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Finishing the back-end part of the presentation for the next meeting.
 * Correcting the searching function for the matches between two teams.
 
-## Wednesday 20191127 ~ 5.0:
+## Wednesday 20191127 ~ 7.0:
 * Fixing some incorrect SQL-statements in DB-factory-module.
 * Working on the API for finishing some new functionalities.
 * Fixing substantial errors preventing API-module from running.
+* Fixing many Exception related to the DB-factory-module in the back-end.
