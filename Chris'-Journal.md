@@ -126,3 +126,48 @@ The Number after the "~" represents the hours of work invested on the tasks on t
 * Adding dynamic search functionality to all string searches meaning that the string has only to be contained in the database to be shown.
 * Design the frontend logic
 *everything with Amir
+
+## Tuesday 20191112 ~ 4.0:
+* Code Refactoring
+* solving HeatMap issues
+* start presentation
+
+## Wednesday 20191113 ~ 2.0:
+* Finishing the back-end part of sprint with amir.
+* fixing search function
+* finish presentation
+* do presentation
+
+## Tuesday 20191119 ~ 3:
+* rewviewing project progress
+* cry
+* finding a way to get at least something ok-ish
+* discussing with amir about the final sprints
+* splitting the german team
+* pray for a miracle
+
+## Wednesday 20191124 ~ 3 :
+* update project documentation
+* set further tasks
+* do some minor tasks to clean up the board
+
+## Tuesday 20191126 ~ 6:
+* getting started with ML
+* undersatandig the math backround for ML
+* looking for common approaches
+* update documentation
+
+## Wednesday 20191127 ~ 8:
+* change the ML task to make sense
+* getting started with keras
+* think about data preparations for ML
+* look at the control mechanisms in ML, instantly ingnore everything more komplex and go for state-of-the-art without deep knowledge
+* claim the power-pc from prof kleiner
+
+## Thursday 20191128 ~ :
+* start working on the power-pc
+* finish the plan for ML
+* decide what parameters to use
+* think about the input vektors for the new card-task
+* decide calssification
+* do a prototype
