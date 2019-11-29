@@ -36,5 +36,5 @@ The choosen enviroment is Keras - i was able to set up a working local prototype
 # Problems:
 
 ML:
-A real good ML-App takes more than 2 weeks.
+A real good ML-Application takes more than 2 weeks.
 The Power-Pc has to be setup and added to the HS-Network. TIME IS SHORT! I'll do my very best though!
