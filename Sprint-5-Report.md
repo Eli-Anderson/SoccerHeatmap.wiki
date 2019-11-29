@@ -33,7 +33,7 @@ The choosen enviroment is Keras - i was able to set up a working local prototype
 
 
 ## Burndownchart_Sprint_5
-![Burndownchart_Sprint_3](https://github.com/Eli-Anderson/SoccerHeatmap/blob/master/brundown_sprint_3.png)
+![Burndownchart_Sprint_5](https://github.com/Eli-Anderson/SoccerHeatmap/blob/master/burndown_sprint_5.png)
 
 # Problems:
 
