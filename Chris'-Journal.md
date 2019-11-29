@@ -164,10 +164,14 @@ The Number after the "~" represents the hours of work invested on the tasks on t
 * look at the control mechanisms in ML, instantly ingnore everything more komplex and go for state-of-the-art without deep knowledge
 * claim the power-pc from prof kleiner
 
-## Thursday 20191128 ~ :
-* start working on the power-pc
+## Thursday 20191128 ~ 5:
 * finish the plan for ML
 * decide what parameters to use
 * think about the input vektors for the new card-task
 * decide calssification
-* do a prototype
+* do a prototype - has to be changed to local
+
+## Friday 20191129 ~ 2:
+* communication power-pc
+* documentation
+* sprint-report
