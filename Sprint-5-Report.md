@@ -12,6 +12,8 @@ The app's functionality has essentially doubled, with the addition of searching 
 - [x] Implement API endpoints for retrieving a specific match's event data (heatmap data)
 - [x] Implement the filter-by-match component on the frontend UI
 - [x] Link the heatmap to use data provided by the filter-by-match component
+- [x] prepare ML
+- [x] Do ML !Just a prototype yet!
 
 ### Progress Reflection
 
