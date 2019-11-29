@@ -28,9 +28,11 @@ The choosen enviroment is Keras - i was able to set up a working local prototype
 
 ### Future Progress
 
+* Implement heatmap visuals for entire team
+* Filter players, matches, teams so only ones with heatmap data are shown
 
 
-## Burndownchart_Sprint_3
+## Burndownchart_Sprint_5
 ![Burndownchart_Sprint_3](https://github.com/Eli-Anderson/SoccerHeatmap/blob/master/brundown_sprint_3.png)
 
 # Problems:
