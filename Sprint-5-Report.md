@@ -17,6 +17,13 @@ The app's functionality has essentially doubled, with the addition of searching 
 
 The majority of the intended goals were completed. The core functionality of the app is now present, but some interesting additions can/will still be made in the coming weeks – this should make the app both more aesthetic as well as more interesting to use.
 
+Christian for ML:
+The ML-part made progress in theory at least. I've been able to get a superficial understandig on what to do, as well as being able to set all tasks.
+The original goals for ML have been dropped, for many reasons, and the new goal will be a clssic classification problem: "The machine will be able to calculate the penalty of a foul: red, yellow or no card."
+For the calculation i will be using all foulcommit data and going for an input vector like positionx, positiony, elapsed at least and maybe more. This has to undergo some testing for usable results. I will do a calssic split, nor i'm sure if i will skip verification, this will depend on the possible processing-iterations in the remaining time. As for most of the control params i will go for state of the art methods and even the easier of them like ReLU. The network will be dense and contains few layers, again: depending on time there will be improves - but this should guarantee there are at least results that makes any sense.
+The choosen enviroment is Keras - i was able to set up a working local prototype on my laptop as well as claiming a power-pc for the real processing. The processed result will be logic results by not being a scalar but a 3-D-Vektor, this will prevent unlogical relations between the results - a yellow card won't be twice as good as no card or half worth of a red card.
+
+
 ### Future Progress
 
 
