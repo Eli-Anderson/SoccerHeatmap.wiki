@@ -30,6 +30,7 @@ The choosen enviroment is Keras - i was able to set up a working local prototype
 
 * Implement heatmap visuals for entire team
 * Filter players, matches, teams so only ones with heatmap data are shown
+* Research (and implement if possible) comparing two entities (players, teams, matches) using the heatmap
 
 
 ## Burndownchart_Sprint_5
