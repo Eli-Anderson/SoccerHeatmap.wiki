@@ -2,7 +2,7 @@
 
 ### Reflection
 
-The app's functionality has essentially doubled, with the addition of searching for data by match. The API's functionality is increasing as well.
+The app's functionality has essentially doubled, with the addition of searching for data by match. The API's functionality is increasing as well. Although there was a lack of communication/teamwork again this sprint, a decent amount of progress was made. The backend code was cleaned up, and the API endpoints have been expanded.
 
 ### Intended Progress
 
