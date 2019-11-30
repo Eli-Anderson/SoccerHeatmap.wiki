@@ -39,6 +39,8 @@ The chosen environment is Keras - I was able to set up a working local prototype
 
 # Problems:
 
+Amir ran into issues getting his backend to run, due to Oracle Instant-client not installing (or being installed) properly.
+
 We have had more issues with lack of communication. We are still not working as an efficient team.
 
 ML:
