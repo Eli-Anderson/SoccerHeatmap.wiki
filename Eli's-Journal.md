@@ -1,6 +1,17 @@
 # Progress Journal
 ## Elijah Anderson
 
+### Saturday 11/30/19:
+#### Hours - 2
+* Continued Sprint 5 Report
+* Merged my own PRs due to lack of responses
+* Uploaded Sprint 5 Burndown chart
+
+### Thursday 11/28/19:
+#### Hours - 1.5
+* Continued Sprint 5 Report
+* Completed the implementation of all event-types for all currently available methods (players and matches)
+
 ### Tuesday 11/26/19:
 #### Hours - 4
 * Continued work on the 'search by match' functionality
