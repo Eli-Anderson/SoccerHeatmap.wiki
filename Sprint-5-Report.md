@@ -32,6 +32,7 @@ The chosen environment is Keras - I was able to set up a working local prototype
 * Filter players, matches, teams so only ones with heatmap data are shown
 * Research (and implement if possible) comparing two entities (players, teams, matches) using the heatmap
 * Look into solving the 'slowness' of the new dropdowns (due to the amount of data in them)
+* finish the described ML tasks and get all issues done
 
 
 ## Burndown Chart Sprint 5
