@@ -97,3 +97,7 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Working on the API for finishing some new functionalities.
 * Fixing substantial errors preventing API-module from running.
 * Fixing many Exception related to the DB-factory-module in the back-end.
+
+## Wednesday 20191204 ~ 2.0:
+* Fixing some constraints in the DB_factory_module.
+* Fixed the issues with Visual Studio Code for running the python project on Amirs Computer.
