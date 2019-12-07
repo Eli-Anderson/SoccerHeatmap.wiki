@@ -104,3 +104,5 @@ The number after the "~" represents the hours of work invested on the tasks on t
 
 ## Saturday 20191207 ~ 4:
 * Creating functionalities in the backend for the machine-learning-module.
+
+## SUM = ~ 71
