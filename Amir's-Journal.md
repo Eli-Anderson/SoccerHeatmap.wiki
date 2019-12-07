@@ -101,3 +101,6 @@ The number after the "~" represents the hours of work invested on the tasks on t
 ## Wednesday 20191204 ~ 2.0:
 * Fixing some constraints in the DB_factory_module.
 * Fixed the issues with Visual Studio Code for running the python project on Amirs Computer.
+
+## Saturday 20191207 ~ 4.0:
+* Creating functionalities in the backend for the machine-learning-module.
