@@ -28,7 +28,7 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Discussion about the technologies to be used for the back-end and the questions to be processed by the AI-processing-unit.
 
 ## Monday 20190923 ~ 3:
-* Discussions about the raw data to be proccessed.
+* Discussions about the raw data to be processed.
 * Updating the feasibility document with notes about the approach.
 
 ## Sunday 20190929 ~ 3:
@@ -45,7 +45,7 @@ The number after the "~" represents the hours of work invested on the tasks on t
 ## Monday 20191007 ~ 3
 * Writing back-end-part of the sprint-report for sprint 1.
 * Writing the db_connection and db_factory Python modules.
-* Pollishing the queries.
+* Polishing the queries.
 
 ## Wednesday 20191009 ~ 4:
 * Writing join queries for the team.
@@ -102,7 +102,11 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Fixing some constraints in the DB_factory_module.
 * Fixed the issues with Visual Studio Code for running the python project on Amirs Computer.
 
-## Saturday 20191207 ~ 4:
+## Saturday 20191207 ~ 2:
+* Researching for functionalities in the backend for the machine-learning-module.
+* Discussing the design of the functionalities in the backend for the machine-learning-module.
+
+## Sunday 20191208 ~ 4:
 * Creating functionalities in the backend for the machine-learning-module.
 
-## SUM = ~ 71
+## SUM = ~ 73
