@@ -106,7 +106,7 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Researching for functionalities in the backend for the machine-learning-module.
 * Discussing the design of the functionalities in the backend for the machine-learning-module.
 
-## Sunday 20191208 ~ 4:
+## Sunday 20191208 ~ 1:
 * Creating functionalities in the backend for the machine-learning-module.
 
-## SUM = ~ 73
+## SUM = ~ 70
