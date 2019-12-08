@@ -1,6 +1,19 @@
 # Progress Journal
 ## Elijah Anderson
 
+### Sunday 12/8/19:
+#### Hours - 5
+* Worked on filtering out Players that do not have any data we can visualize
+   - This required a bit of a rework with how the searchbar functions. Rather than sending API requests when the input changes, we now request all players with data at the start, then filter that list based on the search input
+* Began working on setting up more information for specific events when they are clicked on the Heatmap
+   - Required a bit of a 'hack' due to the Heatmap library not allowing any direct way to handle this
+
+### Wednesday 12/4/19:
+#### Hours - 3
+* Worked on filtering out Teams and Matches that do not have any data we can visualize
+   - This means either they have no actual data, or the data does not include `pos_x` and `pos_y`
+* Talked a bit with Amir about how we could handle this with the player searchbar as well
+
 ### Saturday 11/30/19:
 #### Hours - 2
 * Continued Sprint 5 Report
