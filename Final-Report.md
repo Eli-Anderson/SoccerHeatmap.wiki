@@ -12,7 +12,16 @@ The application is to be hosted on a web server and accessed using a desktop bro
 
 ## Soccer Heatmap
 
-Today, soccer is not only a sport enjoyed globally – it is also an impressively large industry. The amount of data collected from soccer games today is staggering and overwhelming. The typical fan simply cannot digest all of the information that is available, and the majority of the time the data is released in user-_un_friendly forms like Excel sheets. The dataset that our web application uses originally came from a spreadsheet with exactly these issues. After this data was cleaned and stored in a relational database, it became easier to create a front-facing application to provide a better user experience when analyzing.
+Today, soccer is not only a sport enjoyed globally – it is also an impressively large industry. The amount of data collected from soccer games today is staggering and overwhelming. The typical fan simply cannot digest all of the information that is available, and the majority of the time the data is released in user- _un_ friendly forms like Excel sheets. The dataset that our web application uses originally came from a spreadsheet with exactly these issues. After this data was cleaned and stored in a relational database, it became easier to create a front-facing application to provide a better user experience when analyzing.
+
+The Flask server that the API runs on uses the facade pattern, where the API endpoints have no backend logic. Instead, they point towards functionality that is held in a _factory_ in which connections to the database are created, queries are performed, and results are returned. Although Flask is generally regarded as a primitive framework, it provides the tools that we required for a small, simple web server. Flask proved to be a quick and easy way to get our application up and running.
+
+The frontend of the application is built with Javascript using the React library. React is the most popular frontend web library and provides both ease of use and deep customizability. We chose this library because our team members wanted to either learn how to use React or strengthen their skills. Each filter component and its logic is held separately and rendered only when needed. Most of the data-fetching is done by the main App component on initial load, but there are a few components that required specialized requests to function. The general order of functionality is as follows: 
+   1. The user loads the page and a small amount of generic data is requested and stored for later use.
+   2. The user selects the event type that he/she wants to search for
+   3. The user selects whether they want to search by player, team, or match
+   4. The user selects the player, team, or team and match, depending on which option was chosen
+
 
 ## Teamwork Reflection
 
