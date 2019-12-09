@@ -110,7 +110,8 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Creating functionalities in the backend for the machine-learning-module.
 * Testing some of the functions.
 
-## Monday 20191209 ~ 5:
+## Monday 20191209 ~ 6:
 * Optimizing the "all_foulcommits" function for the machine-learning-module.
+* Connecting the function to the machine-learning-module.
 
-## SUM = ~ 76
+## SUM = ~ 77
