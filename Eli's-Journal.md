@@ -1,6 +1,15 @@
 # Progress Journal
 ## Elijah Anderson
 
+### Monday 12/9/19:
+#### Hours - 5
+* Fixed an issue where you could not click events when using filter-by-team/match
+* Did some tinkering with adding in a drag behavior for selecting multiple data-points
+   - Could not get this to work super well, so I scratched it
+* Did some cleaning up and created a PR for my updates
+* Created the Google Slides doc for our presentation and added content for my slides
+* Created the Final Report wiki doc and began working on it
+
 ### Sunday 12/8/19:
 #### Hours - 5
 * Worked on filtering out Players that do not have any data we can visualize
