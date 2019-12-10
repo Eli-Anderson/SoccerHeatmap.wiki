@@ -2,7 +2,7 @@
 ## Elijah Anderson
 
 ### Monday 12/9/19:
-#### Hours - 10
+#### Hours - 9
 * Fixed an issue where you could not click events when using filter-by-team/match
 * Did some tinkering with adding in a drag behavior for selecting multiple data-points
    - Could not get this to work super well, so I scratched it
