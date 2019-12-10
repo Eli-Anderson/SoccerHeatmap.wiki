@@ -8,7 +8,7 @@ The events recorded in this dataset include X,Y coordinates, player name, team n
 
 ## Introduction
 
-The application is to be hosted on a web server and accessed using a desktop browser. A single-page view is presented displaying multiple filtering options for the data to query. Upon selecting a set of filters, a query is initiated and the heatmap is populated with data-points. The heatmap is laid overtop of an image of a soccer field so it is easy to identify exactly where on the field each specific event occurred. The application filters allow for a broad range of datasets.
+The application is to be hosted on a web server and accessed using a desktop browser. A single-page view is presented displaying multiple filtering options for the data to query. Upon selecting a set of filters, a query is initiated and the heatmap is populated with data-points. The heatmap is laid overtop of an image of a soccer field so it is easy to identify exactly where on the field each specific event occurred. The application filters allow for a broad range of data.
 
 ## Soccer Heatmap
 
