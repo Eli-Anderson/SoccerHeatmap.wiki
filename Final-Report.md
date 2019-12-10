@@ -16,16 +16,20 @@ Today, soccer is not only a sport enjoyed globally – it is also an impressivel
 
 The Flask server that the API runs on uses the facade pattern, where the API endpoints have no backend logic. Instead, they point towards functionality that is held in a _factory_ in which connections to the database are created, queries are performed, and results are returned. Although Flask is generally regarded as a primitive framework, it provides the tools that we required for a small, simple web server. Flask proved to be a quick and easy way to get our application up and running.
 
-The frontend of the application is built with Javascript using the React library. React is the most popular frontend web library and provides both ease of use and deep customizability. We chose this library because our team members wanted to either learn how to use React or strengthen their skills. Each filter component and its logic is held separately and rendered only when needed. Most of the data-fetching is done by the main App component on initial load, but there are a few components that required specialized requests to function. The general order of functionality is as follows: 
-   1. The user loads the page and a small amount of generic data is requested and stored for later use.
-   2. The user selects the event type that he/she wants to search for
-   3. The user selects whether they want to search by player, team, or match
-   4. The user selects the player, team, or team and match, depending on which option was chosen
+The frontend of the application is built with Javascript using the React library. React is the most popular frontend web library and provides both ease of use and deep customizability. We chose this library because our team members wanted to either learn how to use React or strengthen their skills. Each filter component and its logic is held separately and rendered only when needed. Most of the data-fetching is done by the main App component on initial load, but there are a few components that required specialized requests to function. The general order of functionality is as follows:
+   1. The page is loaded and a small amount of generic data is requested and stored for later use.
+   2. An event type is selected, displaying further filter options
+   3. A choice is made to search by player, team, or match
+   4. Depending on which option was chosen, a more specific filter is selected
+   5. The heatmap is then updated with the data and the user can click on specific points
+
 
 
 ## Teamwork Reflection
 
+Our team dealt with a variety of internal issues throughout the semester – the largest and longest of which was a general lack of communication. It may be easy to say the root of this was the distance between our members, but in any case we struggled to keep scheduled meetings and basic group updates. Roughly half way through the semester a team member dropped out, leaving the four of us to complete the project. We also had problems with all team members contributing equally.
 
+On a positive note, however, our teamwork did improve as we made our way towards the end of the semester. We felt more comfortable working together and communicating our progress and needs. We were able to complete all of our projected sprints.
 
 ## Conclusion
 
