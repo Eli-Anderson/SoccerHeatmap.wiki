@@ -1,6 +1,11 @@
 # Progress Journal
 ## Elijah Anderson
 
+### Tuesday 12/10/19:
+#### Hours - 2
+* Completed presentation slides
+* Merged my PR because no one else would review it...
+
 ### Monday 12/9/19:
 #### Hours - 9
 * Fixed an issue where you could not click events when using filter-by-team/match
