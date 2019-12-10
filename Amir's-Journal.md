@@ -114,4 +114,7 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Optimizing the "all_foulcommits" function for the machine-learning-module.
 * Connecting the function to the machine-learning-module.
 
-## SUM = ~ 77
+## Tuesday 20191210 ~ 3:
+* Adding the filereade.py to the backend which is responsible for string replacement in a file.
+
+## SUM = ~ 80
