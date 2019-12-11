@@ -1,6 +1,13 @@
 # Progress Journal
 ## Elijah Anderson
 
+### Wednesday 12/11/19:
+#### Hours - 5
+* Began and completed final demo video
+* Fixed major merge conflict issues in master branch
+* Looked over Final Report, fixed some grammar/typos
+* Added in missing section on Ethical Considerations
+
 ### Tuesday 12/10/19:
 #### Hours - 4
 * Completed presentation slides
