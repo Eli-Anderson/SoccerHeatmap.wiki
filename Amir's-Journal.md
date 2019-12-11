@@ -117,11 +117,11 @@ The number after the "~" represents the hours of work invested on the tasks on t
 ## Tuesday 20191210 ~ 3:
 * Adding the filereader.py to the backend which is responsible for string replacement in a file.
 
-## Wednesday 20191211 ~ 5 _(FINAL DAY)_:
+## Wednesday 20191211 ~ 8 _(FINAL DAY)_:
 * Correcting some SQL-queries in the back-end.
 * Writing some parts of the final report.
 * Helping Chris with the machine-learning module.
 * Research and writing code for conversion between one-dimensional NumPy-Array in a two-dimensional NumPy-Array.
 * Writing code for conversion of the NumPy array to a file and vice versa.
 
-## SUM = ~ 86
+## SUM = ~ 89
