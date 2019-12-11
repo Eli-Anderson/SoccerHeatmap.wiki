@@ -191,7 +191,7 @@ The Number after the "~" represents the hours of work invested on the tasks on t
 ## Wednesday 20191204 ~ 4:
 * ML Prototypes with test_data
 
-## Monday 20191209 ~ 10:
+## Monday 20191209 ~ 9:
 * Working on the Preprocessing again
 * implementing network using mostly state-of-the-art: ReLu, Sigmoid for the result scaling, Dense net, and Adam.
 
@@ -200,7 +200,7 @@ The Number after the "~" represents the hours of work invested on the tasks on t
 * First working mechanine, that is pretty dumb beacuse the preproessing had a common beginner mistake: no good value spread in the test labes
 * Slide preparation
 * Report
-## Wednesday 20191211 ~ 10:
+## Wednesday 20191211 ~ 9:
 * second approach for the network: correcting the label values for the test data
 * second mistake: data hat become too easy: machine reaches 100% accuracy by 1 epoch
 * redo the preprocessing again
