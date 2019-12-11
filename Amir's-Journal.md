@@ -106,7 +106,7 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Researching for functionalities in the backend for the machine-learning-module.
 * Discussing the design of the functionalities in the backend for the machine-learning-module.
 
-## Sunday 20191208 ~ 2:
+## Sunday 20191208 ~ 3:
 * Creating functionalities in the backend for the machine-learning-module.
 * Testing some of the functions.
 
@@ -124,4 +124,4 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Research and writing code for conversion between one-dimensional NumPy-Array in a two-dimensional NumPy-Array.
 * Writing code for conversion of the NumPy array to a file and vice versa.
 
-## SUM = ~ 85
+## SUM = ~ 86
