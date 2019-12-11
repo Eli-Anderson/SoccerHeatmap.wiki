@@ -36,7 +36,39 @@ The frontend of the application is built with Javascript using the React library
    4. Depending on which option was chosen, a more specific filter is selected
    5. The heatmap is then updated with the data and the user can click on specific points
 
+## Ethical considerations
 
+(2.02) *Not knowingly use software that is obtained or retained either illegally or unethically.*
+
+As a team, we ensured that all frameworks and libraries were both open-source and free to use for educational projects.
+
+(3.07) *Strive to fully understand the specifications for software on which they work.*
+
+We worked to learn as much about our duties as we could. We used the project as a means to solidify our knowledge of web applications, Python, React, APIs, and machine learning.
+
+(3.09) *Ensure realistic quantitative estimates of cost, scheduling, personnel, quality and outcomes on any project on which they work or propose to work and provide an uncertainty assessment of these estimates.*
+
+In general, we tried to keep our expectations moderate when planning sprints. We did not give unreasonable estimates to Professor Kleiner, and we worked hard to fulfill the ones we did provide.
+
+(3.13) *Be careful to use only accurate data derived by ethical and lawful means, and use it only in ways properly authorized.*
+
+The data we were provided with came directly from Professor Kleiner and the University of Hannover. We did *not* use data from outside sources which may have unethically gotten.
+
+(5.02) *Ensure that software engineers are informed of standards before being held to them.*
+
+We tried to make it clear of the expectations/standards that we all had for each other. We did have some issues with members not fulfilling these expectations, and we tried to resolve this with respectful communication.
+
+(6.07) *Be accurate in stating the characteristics of software on which they work, avoiding not only false claims but also claims that might reasonably be supposed to be speculative, vacuous, deceptive, misleading, or doubtful.*
+
+We were truthful in our descriptions of our work, the application, and our team. We did not hide our failures or embolden our successes. We understand that this project is less about the final product and more about the processes to get there (teamwork, project management, etc.)
+
+(6.08) *Take responsibility for detecting, correcting, and reporting errors in software and associated documents on which they work.*
+
+We did our best at fixing all bugs and issues present in the application. If an issue was found, it was immediately made known and worked on.
+
+(7.08) *In situations outside of their own areas of competence, call upon the opinions of other professionals who have competence in that area.*
+
+For the most part we did not need to call for expertise, but we did get an outsider's (who had professional experience in the industry) opinion on the machine learning aspect of the project.
 
 ## Teamwork Reflection
 
