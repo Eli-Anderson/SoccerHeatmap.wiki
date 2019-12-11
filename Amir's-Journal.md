@@ -42,7 +42,7 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Wrote the Python code for the classes of the domain class model.
 * Wrote the Python code for the connection to the database.
 
-## Monday 20191007 ~ 3
+## Monday 20191007 ~ 5
 * Writing back-end-part of the sprint-report for sprint 1.
 * Writing the db_connection and db_factory Python modules.
 * Polishing the queries.
@@ -125,4 +125,4 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Writing code for conversion of the NumPy array to a file and vice versa.
 *Creating random number generator module with certain distribution.
 
-## SUM = ~ 89
+## SUM = ~ 91
