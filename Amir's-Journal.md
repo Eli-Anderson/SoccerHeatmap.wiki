@@ -123,5 +123,6 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Helping Chris with the machine-learning module.
 * Research and writing code for conversion between one-dimensional NumPy-Array in a two-dimensional NumPy-Array.
 * Writing code for conversion of the NumPy array to a file and vice versa.
+*Creating random number generator module with certain distribution.
 
 ## SUM = ~ 89
