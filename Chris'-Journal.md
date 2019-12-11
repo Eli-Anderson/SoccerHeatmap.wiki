@@ -202,7 +202,7 @@ The Number after the "~" represents the hours of work invested on the tasks on t
 * Report
 ## Wednesday 20191211 ~ 9:
 * second approach for the network: correcting the label values for the test data
-* second mistake: data hat become too easy: machine reaches 100% accuracy by 1 epoch
+* second mistake: data had become too easy: machine reaches 100% accuracy by 1 epoch
 * redo the preprocessing again
 * change queries
 * change splitting
