@@ -121,5 +121,6 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Correcting some SQL-queries in the back-end.
 * Writing some parts of the final report.
 * Helping Chris with the machine-learning module.
+* Research and writing code for conversion between one-dimensional NumPy-Array in a two-dimensional NumPy-Array.
 
 ## SUM = ~ 85
