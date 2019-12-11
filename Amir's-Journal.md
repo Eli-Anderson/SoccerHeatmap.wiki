@@ -115,6 +115,11 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Connecting the function to the machine-learning-module.
 
 ## Tuesday 20191210 ~ 3:
-* Adding the filereade.py to the backend which is responsible for string replacement in a file.
+* Adding the filereader.py to the backend which is responsible for string replacement in a file.
 
-## SUM = ~ 80
+## Wednesday 20191211 ~ 5 _(FINAL DAY)_:
+* Correcting some SQL-queries in the back-end.
+* Writing some parts of the final report.
+* Helping Chris with the machine-learning module.
+
+## SUM = ~ 85
