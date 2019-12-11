@@ -2,9 +2,11 @@
 ## Elijah Anderson
 
 ### Tuesday 12/10/19:
-#### Hours - 2
+#### Hours - 4
 * Completed presentation slides
 * Merged my PR because no one else would review it...
+* More work on the Final Report
+* Presentation
 
 ### Monday 12/9/19:
 #### Hours - 9
