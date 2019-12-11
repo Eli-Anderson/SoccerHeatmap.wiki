@@ -36,6 +36,10 @@ The frontend of the application is built with Javascript using the React library
    4. Depending on which option was chosen, a more specific filter is selected
    5. The heatmap is then updated with the data and the user can click on specific points
 
+## [Sprint 6 Burndown Chart](https://drive.google.com/file/d/10sxsmmRiEEkIVa0eprY6lE_FkMQ-3zJf/view?usp=sharing)
+
+The reason for the steep drop-off this sprint is due to the machine learning issue taking longer than expected. We ran into many issues which forced us to pare down the issue's requirements. In addition, the machine learning issue could have been broken up into smaller issues, which would have helped the burndown chart follow the traditional stair-step form.
+
 ## Ethical considerations
 
 (2.02) *Not knowingly use software that is obtained or retained either illegally or unethically.*
