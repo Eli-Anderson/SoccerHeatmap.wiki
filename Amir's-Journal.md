@@ -125,4 +125,9 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Writing code for conversion of the NumPy array to a file and vice versa.
 *Creating random number generator module with certain distribution.
 
-## SUM = ~ 91
+## Wednesday 20191218 ~ 3:
+* Creating the poster for the poster fair.
+* Writing paragraphs for the poster.
+* Designing the poster.
+
+## SUM = ~ 94
