@@ -130,4 +130,11 @@ The number after the "~" represents the hours of work invested on the tasks on t
 * Writing paragraphs for the poster.
 * Designing the poster.
 
-## SUM = ~ 94
+## Thursday 20191226 ~ 4:
+* Correcting some grammar and spelling mistakes in the texts of the poster.
+* Editing some of the pictures in the poster.
+* Editing some paragraphs in the poster.
+* Specifying the goals relating to the events of the heat-map. 
+
+
+## SUM = ~ 98
